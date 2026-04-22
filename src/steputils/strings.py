@@ -97,18 +97,10 @@ class StringBuffer:
         self.line_number = 1
 
     def look(self, n: int = 0) -> str:
-        try:
-            return self._buffer[self._cursor + n]
-        except IndexError:
-            self._cursor = len(self._buffer)
-            return EOF
+        pass
 
     def get(self) -> str:
-        value = self.look()
-        if value == '\n':
-            self.line_number += 1
-        self._cursor += 1
-        return value
+        pass
 
     def skip(self, n: int = 1) -> None:
-        self._cursor += n
+        pass

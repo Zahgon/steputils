@@ -10,4 +10,4 @@ def guid() -> str:
     Returns a globally unique id as unicode string with a length of
     22 characters according to the IFC standard.
     """
-    return encodebytes(uuid4().bytes)[:22].decode()
+    pass

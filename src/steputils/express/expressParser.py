@@ -1330,7 +1330,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_attribute_ref
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterAttribute_ref" ):
@@ -1371,7 +1371,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_constant_ref
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterConstant_ref" ):
@@ -1412,7 +1412,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_entity_ref
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterEntity_ref" ):
@@ -1453,7 +1453,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_enumeration_ref
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterEnumeration_ref" ):
@@ -1494,7 +1494,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_function_ref
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterFunction_ref" ):
@@ -1535,7 +1535,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_parameter_ref
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterParameter_ref" ):
@@ -1572,11 +1572,11 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def procedure_id(self):
-            return self.getTypedRuleContext(expressParser.Procedure_idContext,0)
+            pass
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_procedure_ref
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterProcedure_ref" ):
@@ -1591,19 +1591,7 @@ class expressParser ( Parser ):
 
     def procedure_ref(self):
 
-        localctx = expressParser.Procedure_refContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 12, self.RULE_procedure_ref)
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 394
-            self.procedure_id()
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Rule_label_refContext(ParserRuleContext):
@@ -1617,7 +1605,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_rule_label_ref
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterRule_label_ref" ):
@@ -1632,19 +1620,7 @@ class expressParser ( Parser ):
 
     def rule_label_ref(self):
 
-        localctx = expressParser.Rule_label_refContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 14, self.RULE_rule_label_ref)
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 396
-            self.rule_label_id()
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Rule_refContext(ParserRuleContext):
@@ -1654,11 +1630,11 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def rule_id(self):
-            return self.getTypedRuleContext(expressParser.Rule_idContext,0)
+            pass
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_rule_ref
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterRule_ref" ):
@@ -1673,19 +1649,7 @@ class expressParser ( Parser ):
 
     def rule_ref(self):
 
-        localctx = expressParser.Rule_refContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 16, self.RULE_rule_ref)
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 398
-            self.rule_id()
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Schema_refContext(ParserRuleContext):
@@ -1695,11 +1659,11 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def schema_id(self):
-            return self.getTypedRuleContext(expressParser.Schema_idContext,0)
+            pass
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_schema_ref
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterSchema_ref" ):
@@ -1714,19 +1678,7 @@ class expressParser ( Parser ):
 
     def schema_ref(self):
 
-        localctx = expressParser.Schema_refContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 18, self.RULE_schema_ref)
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 400
-            self.schema_id()
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Subtype_constraint_refContext(ParserRuleContext):
@@ -1736,11 +1688,11 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def subtype_constraint_id(self):
-            return self.getTypedRuleContext(expressParser.Subtype_constraint_idContext,0)
+            pass
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_subtype_constraint_ref
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterSubtype_constraint_ref" ):
@@ -1755,19 +1707,7 @@ class expressParser ( Parser ):
 
     def subtype_constraint_ref(self):
 
-        localctx = expressParser.Subtype_constraint_refContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 20, self.RULE_subtype_constraint_ref)
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 402
-            self.subtype_constraint_id()
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Type_label_refContext(ParserRuleContext):
@@ -1781,7 +1721,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_type_label_ref
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterType_label_ref" ):
@@ -1822,7 +1762,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_type_ref
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterType_ref" ):
@@ -1863,7 +1803,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_variable_ref
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterVariable_ref" ):
@@ -1900,10 +1840,10 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def ABSTRACT(self):
-            return self.getToken(expressParser.ABSTRACT, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_abstract_entity_declaration
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterAbstract_entity_declaration" ):
@@ -1940,13 +1880,13 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def ABSTRACT(self):
-            return self.getToken(expressParser.ABSTRACT, 0)
+            pass
 
         def SUPERTYPE(self):
-            return self.getToken(expressParser.SUPERTYPE, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_abstract_supertype
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterAbstract_supertype" ):
@@ -1961,23 +1901,7 @@ class expressParser ( Parser ):
 
     def abstract_supertype(self):
 
-        localctx = expressParser.Abstract_supertypeContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 30, self.RULE_abstract_supertype)
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 412
-            self.match(expressParser.ABSTRACT)
-            self.state = 413
-            self.match(expressParser.SUPERTYPE)
-            self.state = 414
-            self.match(expressParser.T__0)
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Abstract_supertype_declarationContext(ParserRuleContext):
@@ -1987,17 +1911,17 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def ABSTRACT(self):
-            return self.getToken(expressParser.ABSTRACT, 0)
+            pass
 
         def SUPERTYPE(self):
-            return self.getToken(expressParser.SUPERTYPE, 0)
+            pass
 
         def subtype_constraint(self):
             return self.getTypedRuleContext(expressParser.Subtype_constraintContext,0)
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_abstract_supertype_declaration
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterAbstract_supertype_declaration" ):
@@ -2052,7 +1976,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_actual_parameter_list
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterActual_parameter_list" ):
@@ -2106,13 +2030,13 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def OR(self):
-            return self.getToken(expressParser.OR, 0)
+            pass
 
         def XOR(self):
-            return self.getToken(expressParser.XOR, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_add_like_op
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterAdd_like_op" ):
@@ -2162,7 +2086,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_aggregate_initializer
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterAggregate_initializer" ):
@@ -2226,7 +2150,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_aggregate_source
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterAggregate_source" ):
@@ -2263,10 +2187,10 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def AGGREGATE(self):
-            return self.getToken(expressParser.AGGREGATE, 0)
+            pass
 
         def OF(self):
-            return self.getToken(expressParser.OF, 0)
+            pass
 
         def parameter_type(self):
             return self.getTypedRuleContext(expressParser.Parameter_typeContext,0)
@@ -2277,7 +2201,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_aggregate_type
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterAggregate_type" ):
@@ -2345,7 +2269,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_aggregation_types
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterAggregation_types" ):
@@ -2405,10 +2329,7 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def declaration(self, i:int=None):
-            if i is None:
-                return self.getTypedRuleContexts(expressParser.DeclarationContext)
-            else:
-                return self.getTypedRuleContext(expressParser.DeclarationContext,i)
+            pass
 
 
         def constant_decl(self):
@@ -2416,11 +2337,11 @@ class expressParser ( Parser ):
 
 
         def local_decl(self):
-            return self.getTypedRuleContext(expressParser.Local_declContext,0)
+            pass
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_algorithm_head
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterAlgorithm_head" ):
@@ -2435,44 +2356,7 @@ class expressParser ( Parser ):
 
     def algorithm_head(self):
 
-        localctx = expressParser.Algorithm_headContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 46, self.RULE_algorithm_head)
-        self._la = 0 # Token type
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 466
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            while ((((_la - 69)) & ~0x3f) == 0 and ((1 << (_la - 69)) & ((1 << (expressParser.ENTITY - 69)) | (1 << (expressParser.FUNCTION - 69)) | (1 << (expressParser.PROCEDURE - 69)) | (1 << (expressParser.SUBTYPE_CONSTRAINT - 69)))) != 0) or _la==expressParser.TYPE:
-                self.state = 463
-                self.declaration()
-                self.state = 468
-                self._errHandler.sync(self)
-                _la = self._input.LA(1)
-
-            self.state = 470
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            if _la==expressParser.CONSTANT:
-                self.state = 469
-                self.constant_decl()
-
-
-            self.state = 473
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            if _la==expressParser.LOCAL:
-                self.state = 472
-                self.local_decl()
-
-
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Alias_stmtContext(ParserRuleContext):
@@ -2482,21 +2366,21 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def ALIAS(self):
-            return self.getToken(expressParser.ALIAS, 0)
+            pass
 
         def variable_id(self):
             return self.getTypedRuleContext(expressParser.Variable_idContext,0)
 
 
         def FOR(self):
-            return self.getToken(expressParser.FOR, 0)
+            pass
 
         def general_ref(self):
             return self.getTypedRuleContext(expressParser.General_refContext,0)
 
 
         def END_ALIAS(self):
-            return self.getToken(expressParser.END_ALIAS, 0)
+            pass
 
         def qualifier(self, i:int=None):
             if i is None:
@@ -2506,14 +2390,11 @@ class expressParser ( Parser ):
 
 
         def stmt(self, i:int=None):
-            if i is None:
-                return self.getTypedRuleContexts(expressParser.StmtContext)
-            else:
-                return self.getTypedRuleContext(expressParser.StmtContext,i)
+            pass
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_alias_stmt
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterAlias_stmt" ):
@@ -2528,54 +2409,7 @@ class expressParser ( Parser ):
 
     def alias_stmt(self):
 
-        localctx = expressParser.Alias_stmtContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 48, self.RULE_alias_stmt)
-        self._la = 0 # Token type
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 475
-            self.match(expressParser.ALIAS)
-            self.state = 476
-            self.variable_id()
-            self.state = 477
-            self.match(expressParser.FOR)
-            self.state = 478
-            self.general_ref()
-            self.state = 482
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            while (((_la) & ~0x3f) == 0 and ((1 << _la) & ((1 << expressParser.T__6) | (1 << expressParser.T__10) | (1 << expressParser.T__13))) != 0):
-                self.state = 479
-                self.qualifier()
-                self.state = 484
-                self._errHandler.sync(self)
-                _la = self._input.LA(1)
-
-            self.state = 485
-            self.match(expressParser.T__0)
-            self.state = 487 
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            while True:
-                self.state = 486
-                self.stmt()
-                self.state = 489 
-                self._errHandler.sync(self)
-                _la = self._input.LA(1)
-                if not ((((_la) & ~0x3f) == 0 and ((1 << _la) & ((1 << expressParser.T__0) | (1 << expressParser.ALIAS) | (1 << expressParser.BEGIN) | (1 << expressParser.CASE))) != 0) or ((((_la - 71)) & ~0x3f) == 0 and ((1 << (_la - 71)) & ((1 << (expressParser.ESCAPE - 71)) | (1 << (expressParser.IF - 71)) | (1 << (expressParser.INSERT - 71)) | (1 << (expressParser.REMOVE - 71)) | (1 << (expressParser.REPEAT - 71)) | (1 << (expressParser.RETURN - 71)) | (1 << (expressParser.SKIP_ - 71)))) != 0) or _la==expressParser.SIMPLE_ID):
-                    break
-
-            self.state = 491
-            self.match(expressParser.END_ALIAS)
-            self.state = 492
-            self.match(expressParser.T__0)
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Array_typeContext(ParserRuleContext):
@@ -2585,27 +2419,27 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def ARRAY(self):
-            return self.getToken(expressParser.ARRAY, 0)
+            pass
 
         def bound_spec(self):
             return self.getTypedRuleContext(expressParser.Bound_specContext,0)
 
 
         def OF(self):
-            return self.getToken(expressParser.OF, 0)
+            pass
 
         def instantiable_type(self):
             return self.getTypedRuleContext(expressParser.Instantiable_typeContext,0)
 
 
         def OPTIONAL(self):
-            return self.getToken(expressParser.OPTIONAL, 0)
+            pass
 
         def UNIQUE(self):
-            return self.getToken(expressParser.UNIQUE, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_array_type
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterArray_type" ):
@@ -2680,7 +2514,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_assignment_stmt
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterAssignment_stmt" ):
@@ -2695,36 +2529,7 @@ class expressParser ( Parser ):
 
     def assignment_stmt(self):
 
-        localctx = expressParser.Assignment_stmtContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 52, self.RULE_assignment_stmt)
-        self._la = 0 # Token type
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 505
-            self.general_ref()
-            self.state = 509
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            while (((_la) & ~0x3f) == 0 and ((1 << _la) & ((1 << expressParser.T__6) | (1 << expressParser.T__10) | (1 << expressParser.T__13))) != 0):
-                self.state = 506
-                self.qualifier()
-                self.state = 511
-                self._errHandler.sync(self)
-                _la = self._input.LA(1)
-
-            self.state = 512
-            self.match(expressParser.T__9)
-            self.state = 513
-            self.expression()
-            self.state = 514
-            self.match(expressParser.T__0)
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Attribute_declContext(ParserRuleContext):
@@ -2742,7 +2547,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_attribute_decl
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterAttribute_decl" ):
@@ -2792,10 +2597,10 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def SIMPLE_ID(self):
-            return self.getToken(expressParser.SIMPLE_ID, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_attribute_id
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterAttribute_id" ):
@@ -2836,7 +2641,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_attribute_qualifier
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterAttribute_qualifier" ):
@@ -2875,10 +2680,10 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def BAG(self):
-            return self.getToken(expressParser.BAG, 0)
+            pass
 
         def OF(self):
-            return self.getToken(expressParser.OF, 0)
+            pass
 
         def instantiable_type(self):
             return self.getTypedRuleContext(expressParser.Instantiable_typeContext,0)
@@ -2889,7 +2694,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_bag_type
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterBag_type" ):
@@ -2939,14 +2744,14 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def BINARY(self):
-            return self.getToken(expressParser.BINARY, 0)
+            pass
 
         def width_spec(self):
             return self.getTypedRuleContext(expressParser.Width_specContext,0)
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_binary_type
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterBinary_type" ):
@@ -2992,10 +2797,10 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def BOOLEAN(self):
-            return self.getToken(expressParser.BOOLEAN, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_boolean_type
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterBoolean_type" ):
@@ -3036,7 +2841,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_bound_1
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterBound_1" ):
@@ -3077,7 +2882,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_bound_2
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterBound_2" ):
@@ -3122,7 +2927,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_bound_spec
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterBound_spec" ):
@@ -3167,16 +2972,16 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def CONST_E(self):
-            return self.getToken(expressParser.CONST_E, 0)
+            pass
 
         def PI(self):
-            return self.getToken(expressParser.PI, 0)
+            pass
 
         def SELF(self):
-            return self.getToken(expressParser.SELF, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_built_in_constant
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterBuilt_in_constant" ):
@@ -3219,94 +3024,94 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def ABS(self):
-            return self.getToken(expressParser.ABS, 0)
+            pass
 
         def ACOS(self):
-            return self.getToken(expressParser.ACOS, 0)
+            pass
 
         def ASIN(self):
-            return self.getToken(expressParser.ASIN, 0)
+            pass
 
         def ATAN(self):
-            return self.getToken(expressParser.ATAN, 0)
+            pass
 
         def BLENGTH(self):
-            return self.getToken(expressParser.BLENGTH, 0)
+            pass
 
         def COS(self):
-            return self.getToken(expressParser.COS, 0)
+            pass
 
         def EXISTS(self):
-            return self.getToken(expressParser.EXISTS, 0)
+            pass
 
         def EXP(self):
-            return self.getToken(expressParser.EXP, 0)
+            pass
 
         def FORMAT(self):
-            return self.getToken(expressParser.FORMAT, 0)
+            pass
 
         def HIBOUND(self):
-            return self.getToken(expressParser.HIBOUND, 0)
+            pass
 
         def HIINDEX(self):
-            return self.getToken(expressParser.HIINDEX, 0)
+            pass
 
         def LENGTH(self):
-            return self.getToken(expressParser.LENGTH, 0)
+            pass
 
         def LOBOUND(self):
-            return self.getToken(expressParser.LOBOUND, 0)
+            pass
 
         def LOINDEX(self):
-            return self.getToken(expressParser.LOINDEX, 0)
+            pass
 
         def LOG(self):
-            return self.getToken(expressParser.LOG, 0)
+            pass
 
         def LOG2(self):
-            return self.getToken(expressParser.LOG2, 0)
+            pass
 
         def LOG10(self):
-            return self.getToken(expressParser.LOG10, 0)
+            pass
 
         def NVL(self):
-            return self.getToken(expressParser.NVL, 0)
+            pass
 
         def ODD(self):
-            return self.getToken(expressParser.ODD, 0)
+            pass
 
         def ROLESOF(self):
-            return self.getToken(expressParser.ROLESOF, 0)
+            pass
 
         def SIN(self):
-            return self.getToken(expressParser.SIN, 0)
+            pass
 
         def SIZEOF(self):
-            return self.getToken(expressParser.SIZEOF, 0)
+            pass
 
         def SQRT(self):
-            return self.getToken(expressParser.SQRT, 0)
+            pass
 
         def TAN(self):
-            return self.getToken(expressParser.TAN, 0)
+            pass
 
         def TYPEOF(self):
-            return self.getToken(expressParser.TYPEOF, 0)
+            pass
 
         def USEDIN(self):
-            return self.getToken(expressParser.USEDIN, 0)
+            pass
 
         def VALUE(self):
-            return self.getToken(expressParser.VALUE, 0)
+            pass
 
         def VALUE_IN(self):
-            return self.getToken(expressParser.VALUE_IN, 0)
+            pass
 
         def VALUE_UNIQUE(self):
-            return self.getToken(expressParser.VALUE_UNIQUE, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_built_in_function
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterBuilt_in_function" ):
@@ -3349,13 +3154,13 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def INSERT(self):
-            return self.getToken(expressParser.INSERT, 0)
+            pass
 
         def REMOVE(self):
-            return self.getToken(expressParser.REMOVE, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_built_in_procedure
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterBuilt_in_procedure" ):
@@ -3370,25 +3175,7 @@ class expressParser ( Parser ):
 
     def built_in_procedure(self):
 
-        localctx = expressParser.Built_in_procedureContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 76, self.RULE_built_in_procedure)
-        self._la = 0 # Token type
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 552
-            _la = self._input.LA(1)
-            if not(_la==expressParser.INSERT or _la==expressParser.REMOVE):
-                self._errHandler.recoverInline(self)
-            else:
-                self._errHandler.reportMatch(self)
-                self.consume()
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Case_actionContext(ParserRuleContext):
@@ -3398,18 +3185,15 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def case_label(self, i:int=None):
-            if i is None:
-                return self.getTypedRuleContexts(expressParser.Case_labelContext)
-            else:
-                return self.getTypedRuleContext(expressParser.Case_labelContext,i)
+            pass
 
 
         def stmt(self):
-            return self.getTypedRuleContext(expressParser.StmtContext,0)
+            pass
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_case_action
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterCase_action" ):
@@ -3424,36 +3208,7 @@ class expressParser ( Parser ):
 
     def case_action(self):
 
-        localctx = expressParser.Case_actionContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 78, self.RULE_case_action)
-        self._la = 0 # Token type
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 554
-            self.case_label()
-            self.state = 559
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            while _la==expressParser.T__2:
-                self.state = 555
-                self.match(expressParser.T__2)
-                self.state = 556
-                self.case_label()
-                self.state = 561
-                self._errHandler.sync(self)
-                _la = self._input.LA(1)
-
-            self.state = 562
-            self.match(expressParser.T__8)
-            self.state = 563
-            self.stmt()
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Case_labelContext(ParserRuleContext):
@@ -3467,7 +3222,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_case_label
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterCase_label" ):
@@ -3482,19 +3237,7 @@ class expressParser ( Parser ):
 
     def case_label(self):
 
-        localctx = expressParser.Case_labelContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 80, self.RULE_case_label)
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 565
-            self.expression()
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Case_stmtContext(ParserRuleContext):
@@ -3504,34 +3247,31 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def CASE(self):
-            return self.getToken(expressParser.CASE, 0)
+            pass
 
         def selector(self):
-            return self.getTypedRuleContext(expressParser.SelectorContext,0)
+            pass
 
 
         def OF(self):
-            return self.getToken(expressParser.OF, 0)
+            pass
 
         def END_CASE(self):
-            return self.getToken(expressParser.END_CASE, 0)
+            pass
 
         def case_action(self, i:int=None):
-            if i is None:
-                return self.getTypedRuleContexts(expressParser.Case_actionContext)
-            else:
-                return self.getTypedRuleContext(expressParser.Case_actionContext,i)
+            pass
 
 
         def OTHERWISE(self):
-            return self.getToken(expressParser.OTHERWISE, 0)
+            pass
 
         def stmt(self):
-            return self.getTypedRuleContext(expressParser.StmtContext,0)
+            pass
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_case_stmt
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterCase_stmt" ):
@@ -3546,50 +3286,7 @@ class expressParser ( Parser ):
 
     def case_stmt(self):
 
-        localctx = expressParser.Case_stmtContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 82, self.RULE_case_stmt)
-        self._la = 0 # Token type
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 567
-            self.match(expressParser.CASE)
-            self.state = 568
-            self.selector()
-            self.state = 569
-            self.match(expressParser.OF)
-            self.state = 573
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            while (((_la) & ~0x3f) == 0 and ((1 << _la) & ((1 << expressParser.T__1) | (1 << expressParser.T__4) | (1 << expressParser.T__5) | (1 << expressParser.T__6) | (1 << expressParser.T__11) | (1 << expressParser.T__14) | (1 << expressParser.ABS) | (1 << expressParser.ACOS) | (1 << expressParser.ASIN) | (1 << expressParser.ATAN) | (1 << expressParser.BLENGTH) | (1 << expressParser.CONST_E) | (1 << expressParser.COS))) != 0) or ((((_la - 72)) & ~0x3f) == 0 and ((1 << (_la - 72)) & ((1 << (expressParser.EXISTS - 72)) | (1 << (expressParser.EXP - 72)) | (1 << (expressParser.FALSE - 72)) | (1 << (expressParser.FORMAT - 72)) | (1 << (expressParser.HIBOUND - 72)) | (1 << (expressParser.HIINDEX - 72)) | (1 << (expressParser.LENGTH - 72)) | (1 << (expressParser.LOBOUND - 72)) | (1 << (expressParser.LOG - 72)) | (1 << (expressParser.LOG10 - 72)) | (1 << (expressParser.LOG2 - 72)) | (1 << (expressParser.LOINDEX - 72)) | (1 << (expressParser.NOT - 72)) | (1 << (expressParser.NVL - 72)) | (1 << (expressParser.ODD - 72)) | (1 << (expressParser.PI - 72)) | (1 << (expressParser.QUERY - 72)) | (1 << (expressParser.ROLESOF - 72)) | (1 << (expressParser.SELF - 72)) | (1 << (expressParser.SIN - 72)) | (1 << (expressParser.SIZEOF - 72)) | (1 << (expressParser.SQRT - 72)) | (1 << (expressParser.TAN - 72)))) != 0) or ((((_la - 137)) & ~0x3f) == 0 and ((1 << (_la - 137)) & ((1 << (expressParser.TRUE - 137)) | (1 << (expressParser.TYPEOF - 137)) | (1 << (expressParser.UNKNOWN - 137)) | (1 << (expressParser.USEDIN - 137)) | (1 << (expressParser.VALUE - 137)) | (1 << (expressParser.VALUE_IN - 137)) | (1 << (expressParser.VALUE_UNIQUE - 137)) | (1 << (expressParser.BINARY_LITERAL - 137)) | (1 << (expressParser.ENCODED_STRING_LITERAL - 137)) | (1 << (expressParser.INTEGER_LITERAL - 137)) | (1 << (expressParser.REAL_LITERAL - 137)) | (1 << (expressParser.SIMPLE_ID - 137)) | (1 << (expressParser.SIMPLE_STRING_LITERAL - 137)))) != 0):
-                self.state = 570
-                self.case_action()
-                self.state = 575
-                self._errHandler.sync(self)
-                _la = self._input.LA(1)
-
-            self.state = 579
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            if _la==expressParser.OTHERWISE:
-                self.state = 576
-                self.match(expressParser.OTHERWISE)
-                self.state = 577
-                self.match(expressParser.T__8)
-                self.state = 578
-                self.stmt()
-
-
-            self.state = 581
-            self.match(expressParser.END_CASE)
-            self.state = 582
-            self.match(expressParser.T__0)
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Compound_stmtContext(ParserRuleContext):
@@ -3599,20 +3296,17 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def BEGIN(self):
-            return self.getToken(expressParser.BEGIN, 0)
+            pass
 
         def END(self):
-            return self.getToken(expressParser.END, 0)
+            pass
 
         def stmt(self, i:int=None):
-            if i is None:
-                return self.getTypedRuleContexts(expressParser.StmtContext)
-            else:
-                return self.getTypedRuleContext(expressParser.StmtContext,i)
+            pass
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_compound_stmt
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterCompound_stmt" ):
@@ -3627,36 +3321,7 @@ class expressParser ( Parser ):
 
     def compound_stmt(self):
 
-        localctx = expressParser.Compound_stmtContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 84, self.RULE_compound_stmt)
-        self._la = 0 # Token type
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 584
-            self.match(expressParser.BEGIN)
-            self.state = 586 
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            while True:
-                self.state = 585
-                self.stmt()
-                self.state = 588 
-                self._errHandler.sync(self)
-                _la = self._input.LA(1)
-                if not ((((_la) & ~0x3f) == 0 and ((1 << _la) & ((1 << expressParser.T__0) | (1 << expressParser.ALIAS) | (1 << expressParser.BEGIN) | (1 << expressParser.CASE))) != 0) or ((((_la - 71)) & ~0x3f) == 0 and ((1 << (_la - 71)) & ((1 << (expressParser.ESCAPE - 71)) | (1 << (expressParser.IF - 71)) | (1 << (expressParser.INSERT - 71)) | (1 << (expressParser.REMOVE - 71)) | (1 << (expressParser.REPEAT - 71)) | (1 << (expressParser.RETURN - 71)) | (1 << (expressParser.SKIP_ - 71)))) != 0) or _la==expressParser.SIMPLE_ID):
-                    break
-
-            self.state = 590
-            self.match(expressParser.END)
-            self.state = 591
-            self.match(expressParser.T__0)
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Concrete_typesContext(ParserRuleContext):
@@ -3678,7 +3343,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_concrete_types
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterConcrete_types" ):
@@ -3745,7 +3410,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_constant_body
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterConstant_body" ):
@@ -3792,10 +3457,10 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def CONSTANT(self):
-            return self.getToken(expressParser.CONSTANT, 0)
+            pass
 
         def END_CONSTANT(self):
-            return self.getToken(expressParser.END_CONSTANT, 0)
+            pass
 
         def constant_body(self, i:int=None):
             if i is None:
@@ -3805,7 +3470,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_constant_decl
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterConstant_decl" ):
@@ -3867,7 +3532,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_constant_factor
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterConstant_factor" ):
@@ -3917,10 +3582,10 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def SIMPLE_ID(self):
-            return self.getToken(expressParser.SIMPLE_ID, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_constant_id
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterConstant_id" ):
@@ -3965,7 +3630,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_constructed_types
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterConstructed_types" ):
@@ -4019,15 +3684,15 @@ class expressParser ( Parser ):
 
 
         def function_decl(self):
-            return self.getTypedRuleContext(expressParser.Function_declContext,0)
+            pass
 
 
         def procedure_decl(self):
-            return self.getTypedRuleContext(expressParser.Procedure_declContext,0)
+            pass
 
 
         def subtype_constraint_decl(self):
-            return self.getTypedRuleContext(expressParser.Subtype_constraint_declContext,0)
+            pass
 
 
         def type_decl(self):
@@ -4035,7 +3700,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_declaration
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterDeclaration" ):
@@ -4050,47 +3715,7 @@ class expressParser ( Parser ):
 
     def declaration(self):
 
-        localctx = expressParser.DeclarationContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 98, self.RULE_declaration)
-        try:
-            self.state = 629
-            self._errHandler.sync(self)
-            token = self._input.LA(1)
-            if token in [expressParser.ENTITY]:
-                self.enterOuterAlt(localctx, 1)
-                self.state = 624
-                self.entity_decl()
-                pass
-            elif token in [expressParser.FUNCTION]:
-                self.enterOuterAlt(localctx, 2)
-                self.state = 625
-                self.function_decl()
-                pass
-            elif token in [expressParser.PROCEDURE]:
-                self.enterOuterAlt(localctx, 3)
-                self.state = 626
-                self.procedure_decl()
-                pass
-            elif token in [expressParser.SUBTYPE_CONSTRAINT]:
-                self.enterOuterAlt(localctx, 4)
-                self.state = 627
-                self.subtype_constraint_decl()
-                pass
-            elif token in [expressParser.TYPE]:
-                self.enterOuterAlt(localctx, 5)
-                self.state = 628
-                self.type_decl()
-                pass
-            else:
-                raise NoViableAltException(self)
-
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Derived_attrContext(ParserRuleContext):
@@ -4112,7 +3737,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_derived_attr
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterDerived_attr" ):
@@ -4159,7 +3784,7 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def DERIVE(self):
-            return self.getToken(expressParser.DERIVE, 0)
+            pass
 
         def derived_attr(self, i:int=None):
             if i is None:
@@ -4169,7 +3794,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_derive_clause
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterDerive_clause" ):
@@ -4227,7 +3852,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_domain_rule
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterDomain_rule" ):
@@ -4282,7 +3907,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_element
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterElement" ):
@@ -4353,7 +3978,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_entity_body
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterEntity_body" ):
@@ -4442,7 +4067,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_entity_constructor
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterEntity_constructor" ):
@@ -4512,10 +4137,10 @@ class expressParser ( Parser ):
 
 
         def END_ENTITY(self):
-            return self.getToken(expressParser.END_ENTITY, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_entity_decl
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterEntity_decl" ):
@@ -4558,7 +4183,7 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def ENTITY(self):
-            return self.getToken(expressParser.ENTITY, 0)
+            pass
 
         def entity_id(self):
             return self.getTypedRuleContext(expressParser.Entity_idContext,0)
@@ -4569,7 +4194,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_entity_head
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterEntity_head" ):
@@ -4612,10 +4237,10 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def SIMPLE_ID(self):
-            return self.getToken(expressParser.SIMPLE_ID, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_entity_id
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterEntity_id" ):
@@ -4652,21 +4277,21 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def BASED_ON(self):
-            return self.getToken(expressParser.BASED_ON, 0)
+            pass
 
         def type_ref(self):
             return self.getTypedRuleContext(expressParser.Type_refContext,0)
 
 
         def WITH(self):
-            return self.getToken(expressParser.WITH, 0)
+            pass
 
         def enumeration_items(self):
             return self.getTypedRuleContext(expressParser.Enumeration_itemsContext,0)
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_enumeration_extension
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterEnumeration_extension" ):
@@ -4716,10 +4341,10 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def SIMPLE_ID(self):
-            return self.getToken(expressParser.SIMPLE_ID, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_enumeration_id
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterEnumeration_id" ):
@@ -4763,7 +4388,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_enumeration_items
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterEnumeration_items" ):
@@ -4825,7 +4450,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_enumeration_reference
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterEnumeration_reference" ):
@@ -4872,24 +4497,24 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def ENUMERATION(self):
-            return self.getToken(expressParser.ENUMERATION, 0)
+            pass
 
         def EXTENSIBLE(self):
-            return self.getToken(expressParser.EXTENSIBLE, 0)
+            pass
 
         def enumeration_extension(self):
             return self.getTypedRuleContext(expressParser.Enumeration_extensionContext,0)
 
 
         def OF(self):
-            return self.getToken(expressParser.OF, 0)
+            pass
 
         def enumeration_items(self):
             return self.getTypedRuleContext(expressParser.Enumeration_itemsContext,0)
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_enumeration_type
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterEnumeration_type" ):
@@ -4952,10 +4577,10 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def ESCAPE(self):
-            return self.getToken(expressParser.ESCAPE, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_escape_stmt
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterEscape_stmt" ):
@@ -4970,21 +4595,7 @@ class expressParser ( Parser ):
 
     def escape_stmt(self):
 
-        localctx = expressParser.Escape_stmtContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 128, self.RULE_escape_stmt)
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 735
-            self.match(expressParser.ESCAPE)
-            self.state = 736
-            self.match(expressParser.T__0)
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Explicit_attrContext(ParserRuleContext):
@@ -5005,10 +4616,10 @@ class expressParser ( Parser ):
 
 
         def OPTIONAL(self):
-            return self.getToken(expressParser.OPTIONAL, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_explicit_attr
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterExplicit_attr" ):
@@ -5081,7 +4692,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_expression
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterExpression" ):
@@ -5136,7 +4747,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_factor
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterFactor" ):
@@ -5195,7 +4806,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_formal_parameter
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterFormal_parameter" ):
@@ -5210,36 +4821,7 @@ class expressParser ( Parser ):
 
     def formal_parameter(self):
 
-        localctx = expressParser.Formal_parameterContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 136, self.RULE_formal_parameter)
-        self._la = 0 # Token type
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 761
-            self.parameter_id()
-            self.state = 766
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            while _la==expressParser.T__2:
-                self.state = 762
-                self.match(expressParser.T__2)
-                self.state = 763
-                self.parameter_id()
-                self.state = 768
-                self._errHandler.sync(self)
-                _la = self._input.LA(1)
-
-            self.state = 769
-            self.match(expressParser.T__8)
-            self.state = 770
-            self.parameter_type()
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Function_callContext(ParserRuleContext):
@@ -5261,7 +4843,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_function_call
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterFunction_call" ):
@@ -5319,25 +4901,22 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def function_head(self):
-            return self.getTypedRuleContext(expressParser.Function_headContext,0)
+            pass
 
 
         def algorithm_head(self):
-            return self.getTypedRuleContext(expressParser.Algorithm_headContext,0)
+            pass
 
 
         def END_FUNCTION(self):
-            return self.getToken(expressParser.END_FUNCTION, 0)
+            pass
 
         def stmt(self, i:int=None):
-            if i is None:
-                return self.getTypedRuleContexts(expressParser.StmtContext)
-            else:
-                return self.getTypedRuleContext(expressParser.StmtContext,i)
+            pass
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_function_decl
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterFunction_decl" ):
@@ -5352,38 +4931,7 @@ class expressParser ( Parser ):
 
     def function_decl(self):
 
-        localctx = expressParser.Function_declContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 140, self.RULE_function_decl)
-        self._la = 0 # Token type
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 779
-            self.function_head()
-            self.state = 780
-            self.algorithm_head()
-            self.state = 782 
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            while True:
-                self.state = 781
-                self.stmt()
-                self.state = 784 
-                self._errHandler.sync(self)
-                _la = self._input.LA(1)
-                if not ((((_la) & ~0x3f) == 0 and ((1 << _la) & ((1 << expressParser.T__0) | (1 << expressParser.ALIAS) | (1 << expressParser.BEGIN) | (1 << expressParser.CASE))) != 0) or ((((_la - 71)) & ~0x3f) == 0 and ((1 << (_la - 71)) & ((1 << (expressParser.ESCAPE - 71)) | (1 << (expressParser.IF - 71)) | (1 << (expressParser.INSERT - 71)) | (1 << (expressParser.REMOVE - 71)) | (1 << (expressParser.REPEAT - 71)) | (1 << (expressParser.RETURN - 71)) | (1 << (expressParser.SKIP_ - 71)))) != 0) or _la==expressParser.SIMPLE_ID):
-                    break
-
-            self.state = 786
-            self.match(expressParser.END_FUNCTION)
-            self.state = 787
-            self.match(expressParser.T__0)
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Function_headContext(ParserRuleContext):
@@ -5393,7 +4941,7 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def FUNCTION(self):
-            return self.getToken(expressParser.FUNCTION, 0)
+            pass
 
         def function_id(self):
             return self.getTypedRuleContext(expressParser.Function_idContext,0)
@@ -5404,14 +4952,11 @@ class expressParser ( Parser ):
 
 
         def formal_parameter(self, i:int=None):
-            if i is None:
-                return self.getTypedRuleContexts(expressParser.Formal_parameterContext)
-            else:
-                return self.getTypedRuleContext(expressParser.Formal_parameterContext,i)
+            pass
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_function_head
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterFunction_head" ):
@@ -5426,52 +4971,7 @@ class expressParser ( Parser ):
 
     def function_head(self):
 
-        localctx = expressParser.Function_headContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 142, self.RULE_function_head)
-        self._la = 0 # Token type
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 789
-            self.match(expressParser.FUNCTION)
-            self.state = 790
-            self.function_id()
-            self.state = 802
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            if _la==expressParser.T__1:
-                self.state = 791
-                self.match(expressParser.T__1)
-                self.state = 792
-                self.formal_parameter()
-                self.state = 797
-                self._errHandler.sync(self)
-                _la = self._input.LA(1)
-                while _la==expressParser.T__0:
-                    self.state = 793
-                    self.match(expressParser.T__0)
-                    self.state = 794
-                    self.formal_parameter()
-                    self.state = 799
-                    self._errHandler.sync(self)
-                    _la = self._input.LA(1)
-
-                self.state = 800
-                self.match(expressParser.T__3)
-
-
-            self.state = 804
-            self.match(expressParser.T__8)
-            self.state = 805
-            self.parameter_type()
-            self.state = 806
-            self.match(expressParser.T__0)
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Function_idContext(ParserRuleContext):
@@ -5481,10 +4981,10 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def SIMPLE_ID(self):
-            return self.getToken(expressParser.SIMPLE_ID, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_function_id
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterFunction_id" ):
@@ -5537,7 +5037,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_generalized_types
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterGeneralized_types" ):
@@ -5613,7 +5113,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_general_aggregation_types
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterGeneral_aggregation_types" ):
@@ -5673,10 +5173,10 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def ARRAY(self):
-            return self.getToken(expressParser.ARRAY, 0)
+            pass
 
         def OF(self):
-            return self.getToken(expressParser.OF, 0)
+            pass
 
         def parameter_type(self):
             return self.getTypedRuleContext(expressParser.Parameter_typeContext,0)
@@ -5687,13 +5187,13 @@ class expressParser ( Parser ):
 
 
         def OPTIONAL(self):
-            return self.getToken(expressParser.OPTIONAL, 0)
+            pass
 
         def UNIQUE(self):
-            return self.getToken(expressParser.UNIQUE, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_general_array_type
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterGeneral_array_type" ):
@@ -5759,10 +5259,10 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def BAG(self):
-            return self.getToken(expressParser.BAG, 0)
+            pass
 
         def OF(self):
-            return self.getToken(expressParser.OF, 0)
+            pass
 
         def parameter_type(self):
             return self.getTypedRuleContext(expressParser.Parameter_typeContext,0)
@@ -5773,7 +5273,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_general_bag_type
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterGeneral_bag_type" ):
@@ -5823,10 +5323,10 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def LIST(self):
-            return self.getToken(expressParser.LIST, 0)
+            pass
 
         def OF(self):
-            return self.getToken(expressParser.OF, 0)
+            pass
 
         def parameter_type(self):
             return self.getTypedRuleContext(expressParser.Parameter_typeContext,0)
@@ -5837,10 +5337,10 @@ class expressParser ( Parser ):
 
 
         def UNIQUE(self):
-            return self.getToken(expressParser.UNIQUE, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_general_list_type
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterGeneral_list_type" ):
@@ -5906,7 +5406,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_general_ref
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterGeneral_ref" ):
@@ -5956,10 +5456,10 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def SET(self):
-            return self.getToken(expressParser.SET, 0)
+            pass
 
         def OF(self):
-            return self.getToken(expressParser.OF, 0)
+            pass
 
         def parameter_type(self):
             return self.getTypedRuleContext(expressParser.Parameter_typeContext,0)
@@ -5970,7 +5470,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_general_set_type
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterGeneral_set_type" ):
@@ -6020,14 +5520,14 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def GENERIC_ENTITY(self):
-            return self.getToken(expressParser.GENERIC_ENTITY, 0)
+            pass
 
         def type_label(self):
             return self.getTypedRuleContext(expressParser.Type_labelContext,0)
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_generic_entity_type
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterGeneric_entity_type" ):
@@ -6075,14 +5575,14 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def GENERIC(self):
-            return self.getToken(expressParser.GENERIC, 0)
+            pass
 
         def type_label(self):
             return self.getTypedRuleContext(expressParser.Type_labelContext,0)
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_generic_type
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterGeneric_type" ):
@@ -6134,7 +5634,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_group_qualifier
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterGroup_qualifier" ):
@@ -6173,30 +5673,27 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def IF(self):
-            return self.getToken(expressParser.IF, 0)
+            pass
 
         def logical_expression(self):
             return self.getTypedRuleContext(expressParser.Logical_expressionContext,0)
 
 
         def THEN(self):
-            return self.getToken(expressParser.THEN, 0)
+            pass
 
         def END_IF(self):
-            return self.getToken(expressParser.END_IF, 0)
+            pass
 
         def stmt(self, i:int=None):
-            if i is None:
-                return self.getTypedRuleContexts(expressParser.StmtContext)
-            else:
-                return self.getTypedRuleContext(expressParser.StmtContext,i)
+            pass
 
 
         def ELSE(self):
-            return self.getToken(expressParser.ELSE, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_if_stmt
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterIf_stmt" ):
@@ -6211,60 +5708,7 @@ class expressParser ( Parser ):
 
     def if_stmt(self):
 
-        localctx = expressParser.If_stmtContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 166, self.RULE_if_stmt)
-        self._la = 0 # Token type
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 876
-            self.match(expressParser.IF)
-            self.state = 877
-            self.logical_expression()
-            self.state = 878
-            self.match(expressParser.THEN)
-            self.state = 880 
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            while True:
-                self.state = 879
-                self.stmt()
-                self.state = 882 
-                self._errHandler.sync(self)
-                _la = self._input.LA(1)
-                if not ((((_la) & ~0x3f) == 0 and ((1 << _la) & ((1 << expressParser.T__0) | (1 << expressParser.ALIAS) | (1 << expressParser.BEGIN) | (1 << expressParser.CASE))) != 0) or ((((_la - 71)) & ~0x3f) == 0 and ((1 << (_la - 71)) & ((1 << (expressParser.ESCAPE - 71)) | (1 << (expressParser.IF - 71)) | (1 << (expressParser.INSERT - 71)) | (1 << (expressParser.REMOVE - 71)) | (1 << (expressParser.REPEAT - 71)) | (1 << (expressParser.RETURN - 71)) | (1 << (expressParser.SKIP_ - 71)))) != 0) or _la==expressParser.SIMPLE_ID):
-                    break
-
-            self.state = 890
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            if _la==expressParser.ELSE:
-                self.state = 884
-                self.match(expressParser.ELSE)
-                self.state = 886 
-                self._errHandler.sync(self)
-                _la = self._input.LA(1)
-                while True:
-                    self.state = 885
-                    self.stmt()
-                    self.state = 888 
-                    self._errHandler.sync(self)
-                    _la = self._input.LA(1)
-                    if not ((((_la) & ~0x3f) == 0 and ((1 << _la) & ((1 << expressParser.T__0) | (1 << expressParser.ALIAS) | (1 << expressParser.BEGIN) | (1 << expressParser.CASE))) != 0) or ((((_la - 71)) & ~0x3f) == 0 and ((1 << (_la - 71)) & ((1 << (expressParser.ESCAPE - 71)) | (1 << (expressParser.IF - 71)) | (1 << (expressParser.INSERT - 71)) | (1 << (expressParser.REMOVE - 71)) | (1 << (expressParser.REPEAT - 71)) | (1 << (expressParser.RETURN - 71)) | (1 << (expressParser.SKIP_ - 71)))) != 0) or _la==expressParser.SIMPLE_ID):
-                        break
-
-
-
-            self.state = 892
-            self.match(expressParser.END_IF)
-            self.state = 893
-            self.match(expressParser.T__0)
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class IncrementContext(ParserRuleContext):
@@ -6278,7 +5722,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_increment
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterIncrement" ):
@@ -6293,19 +5737,7 @@ class expressParser ( Parser ):
 
     def increment(self):
 
-        localctx = expressParser.IncrementContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 168, self.RULE_increment)
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 895
-            self.numeric_expression()
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Increment_controlContext(ParserRuleContext):
@@ -6323,21 +5755,21 @@ class expressParser ( Parser ):
 
 
         def TO(self):
-            return self.getToken(expressParser.TO, 0)
+            pass
 
         def bound_2(self):
             return self.getTypedRuleContext(expressParser.Bound_2Context,0)
 
 
         def BY(self):
-            return self.getToken(expressParser.BY, 0)
+            pass
 
         def increment(self):
-            return self.getTypedRuleContext(expressParser.IncrementContext,0)
+            pass
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_increment_control
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterIncrement_control" ):
@@ -6352,38 +5784,7 @@ class expressParser ( Parser ):
 
     def increment_control(self):
 
-        localctx = expressParser.Increment_controlContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 170, self.RULE_increment_control)
-        self._la = 0 # Token type
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 897
-            self.variable_id()
-            self.state = 898
-            self.match(expressParser.T__9)
-            self.state = 899
-            self.bound_1()
-            self.state = 900
-            self.match(expressParser.TO)
-            self.state = 901
-            self.bound_2()
-            self.state = 904
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            if _la==expressParser.BY:
-                self.state = 902
-                self.match(expressParser.BY)
-                self.state = 903
-                self.increment()
-
-
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class IndexContext(ParserRuleContext):
@@ -6397,7 +5798,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_index
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterIndex" ):
@@ -6438,7 +5839,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_index_1
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterIndex_1" ):
@@ -6479,7 +5880,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_index_2
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterIndex_2" ):
@@ -6524,7 +5925,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_index_qualifier
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterIndex_qualifier" ):
@@ -6584,7 +5985,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_instantiable_type
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterInstantiable_type" ):
@@ -6634,10 +6035,10 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def INTEGER(self):
-            return self.getToken(expressParser.INTEGER, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_integer_type
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterInteger_type" ):
@@ -6674,15 +6075,15 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def reference_clause(self):
-            return self.getTypedRuleContext(expressParser.Reference_clauseContext,0)
+            pass
 
 
         def use_clause(self):
-            return self.getTypedRuleContext(expressParser.Use_clauseContext,0)
+            pass
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_interface_specification
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterInterface_specification" ):
@@ -6697,32 +6098,7 @@ class expressParser ( Parser ):
 
     def interface_specification(self):
 
-        localctx = expressParser.Interface_specificationContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 184, self.RULE_interface_specification)
-        try:
-            self.state = 928
-            self._errHandler.sync(self)
-            token = self._input.LA(1)
-            if token in [expressParser.REFERENCE]:
-                self.enterOuterAlt(localctx, 1)
-                self.state = 926
-                self.reference_clause()
-                pass
-            elif token in [expressParser.USE]:
-                self.enterOuterAlt(localctx, 2)
-                self.state = 927
-                self.use_clause()
-                pass
-            else:
-                raise NoViableAltException(self)
-
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class IntervalContext(ParserRuleContext):
@@ -6751,7 +6127,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_interval
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterInterval" ):
@@ -6804,7 +6180,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_interval_high
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterInterval_high" ):
@@ -6845,7 +6221,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_interval_item
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterInterval_item" ):
@@ -6886,7 +6262,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_interval_low
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterInterval_low" ):
@@ -6924,7 +6300,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_interval_op
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterInterval_op" ):
@@ -6978,27 +6354,27 @@ class expressParser ( Parser ):
 
 
         def FOR(self):
-            return self.getToken(expressParser.FOR, 0)
+            pass
 
         def attribute_ref(self):
             return self.getTypedRuleContext(expressParser.Attribute_refContext,0)
 
 
         def OF(self):
-            return self.getToken(expressParser.OF, 0)
+            pass
 
         def SET(self):
-            return self.getToken(expressParser.SET, 0)
+            pass
 
         def BAG(self):
-            return self.getToken(expressParser.BAG, 0)
+            pass
 
         def bound_spec(self):
             return self.getTypedRuleContext(expressParser.Bound_specContext,0)
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_inverse_attr
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterInverse_attr" ):
@@ -7079,7 +6455,7 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def INVERSE(self):
-            return self.getToken(expressParser.INVERSE, 0)
+            pass
 
         def inverse_attr(self, i:int=None):
             if i is None:
@@ -7089,7 +6465,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_inverse_clause
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterInverse_clause" ):
@@ -7139,10 +6515,10 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def LIST(self):
-            return self.getToken(expressParser.LIST, 0)
+            pass
 
         def OF(self):
-            return self.getToken(expressParser.OF, 0)
+            pass
 
         def instantiable_type(self):
             return self.getTypedRuleContext(expressParser.Instantiable_typeContext,0)
@@ -7153,10 +6529,10 @@ class expressParser ( Parser ):
 
 
         def UNIQUE(self):
-            return self.getToken(expressParser.UNIQUE, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_list_type
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterList_type" ):
@@ -7214,24 +6590,24 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def BINARY_LITERAL(self):
-            return self.getToken(expressParser.BINARY_LITERAL, 0)
+            pass
 
         def logical_literal(self):
             return self.getTypedRuleContext(expressParser.Logical_literalContext,0)
 
 
         def REAL_LITERAL(self):
-            return self.getToken(expressParser.REAL_LITERAL, 0)
+            pass
 
         def INTEGER_LITERAL(self):
-            return self.getToken(expressParser.INTEGER_LITERAL, 0)
+            pass
 
         def string_literal(self):
             return self.getTypedRuleContext(expressParser.String_literalContext,0)
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_literal
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterLiteral" ):
@@ -7296,20 +6672,17 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def LOCAL(self):
-            return self.getToken(expressParser.LOCAL, 0)
+            pass
 
         def END_LOCAL(self):
-            return self.getToken(expressParser.END_LOCAL, 0)
+            pass
 
         def local_variable(self, i:int=None):
-            if i is None:
-                return self.getTypedRuleContexts(expressParser.Local_variableContext)
-            else:
-                return self.getTypedRuleContext(expressParser.Local_variableContext,i)
+            pass
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_local_decl
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterLocal_decl" ):
@@ -7324,36 +6697,7 @@ class expressParser ( Parser ):
 
     def local_decl(self):
 
-        localctx = expressParser.Local_declContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 204, self.RULE_local_decl)
-        self._la = 0 # Token type
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 988
-            self.match(expressParser.LOCAL)
-            self.state = 990 
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            while True:
-                self.state = 989
-                self.local_variable()
-                self.state = 992 
-                self._errHandler.sync(self)
-                _la = self._input.LA(1)
-                if not (_la==expressParser.SIMPLE_ID):
-                    break
-
-            self.state = 994
-            self.match(expressParser.END_LOCAL)
-            self.state = 995
-            self.match(expressParser.T__0)
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Local_variableContext(ParserRuleContext):
@@ -7378,7 +6722,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_local_variable
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterLocal_variable" ):
@@ -7393,48 +6737,7 @@ class expressParser ( Parser ):
 
     def local_variable(self):
 
-        localctx = expressParser.Local_variableContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 206, self.RULE_local_variable)
-        self._la = 0 # Token type
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 997
-            self.variable_id()
-            self.state = 1002
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            while _la==expressParser.T__2:
-                self.state = 998
-                self.match(expressParser.T__2)
-                self.state = 999
-                self.variable_id()
-                self.state = 1004
-                self._errHandler.sync(self)
-                _la = self._input.LA(1)
-
-            self.state = 1005
-            self.match(expressParser.T__8)
-            self.state = 1006
-            self.parameter_type()
-            self.state = 1009
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            if _la==expressParser.T__9:
-                self.state = 1007
-                self.match(expressParser.T__9)
-                self.state = 1008
-                self.expression()
-
-
-            self.state = 1011
-            self.match(expressParser.T__0)
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Logical_expressionContext(ParserRuleContext):
@@ -7448,7 +6751,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_logical_expression
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterLogical_expression" ):
@@ -7485,16 +6788,16 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def FALSE(self):
-            return self.getToken(expressParser.FALSE, 0)
+            pass
 
         def TRUE(self):
-            return self.getToken(expressParser.TRUE, 0)
+            pass
 
         def UNKNOWN(self):
-            return self.getToken(expressParser.UNKNOWN, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_logical_literal
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterLogical_literal" ):
@@ -7537,10 +6840,10 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def LOGICAL(self):
-            return self.getToken(expressParser.LOGICAL, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_logical_type
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterLogical_type" ):
@@ -7577,16 +6880,16 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def DIV(self):
-            return self.getToken(expressParser.DIV, 0)
+            pass
 
         def MOD(self):
-            return self.getToken(expressParser.MOD, 0)
+            pass
 
         def AND(self):
-            return self.getToken(expressParser.AND, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_multiplication_like_op
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterMultiplication_like_op" ):
@@ -7637,7 +6940,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_named_types
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterNamed_types" ):
@@ -7691,7 +6994,7 @@ class expressParser ( Parser ):
 
 
         def AS(self):
-            return self.getToken(expressParser.AS, 0)
+            pass
 
         def entity_id(self):
             return self.getTypedRuleContext(expressParser.Entity_idContext,0)
@@ -7702,7 +7005,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_named_type_or_rename
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterNamed_type_or_rename" ):
@@ -7717,42 +7020,7 @@ class expressParser ( Parser ):
 
     def named_type_or_rename(self):
 
-        localctx = expressParser.Named_type_or_renameContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 218, self.RULE_named_type_or_rename)
-        self._la = 0 # Token type
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 1025
-            self.named_types()
-            self.state = 1031
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            if _la==expressParser.AS:
-                self.state = 1026
-                self.match(expressParser.AS)
-                self.state = 1029
-                self._errHandler.sync(self)
-                la_ = self._interp.adaptivePredict(self._input,81,self._ctx)
-                if la_ == 1:
-                    self.state = 1027
-                    self.entity_id()
-                    pass
-
-                elif la_ == 2:
-                    self.state = 1028
-                    self.type_id()
-                    pass
-
-
-
-
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Null_stmtContext(ParserRuleContext):
@@ -7763,7 +7031,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_null_stmt
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterNull_stmt" ):
@@ -7778,19 +7046,7 @@ class expressParser ( Parser ):
 
     def null_stmt(self):
 
-        localctx = expressParser.Null_stmtContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 220, self.RULE_null_stmt)
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 1033
-            self.match(expressParser.T__0)
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Number_typeContext(ParserRuleContext):
@@ -7800,10 +7056,10 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def NUMBER(self):
-            return self.getToken(expressParser.NUMBER, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_number_type
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterNumber_type" ):
@@ -7844,7 +7100,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_numeric_expression
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterNumeric_expression" ):
@@ -7881,7 +7137,7 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def ONEOF(self):
-            return self.getToken(expressParser.ONEOF, 0)
+            pass
 
         def supertype_expression(self, i:int=None):
             if i is None:
@@ -7891,7 +7147,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_one_of
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterOne_of" ):
@@ -7951,7 +7207,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_parameter
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterParameter" ):
@@ -7988,10 +7244,10 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def SIMPLE_ID(self):
-            return self.getToken(expressParser.SIMPLE_ID, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_parameter_id
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterParameter_id" ):
@@ -8040,7 +7296,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_parameter_type
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterParameter_type" ):
@@ -8099,7 +7355,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_population
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterPopulation" ):
@@ -8140,7 +7396,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_precision_spec
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterPrecision_spec" ):
@@ -8192,7 +7448,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_primary
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterPrimary" ):
@@ -8253,11 +7509,11 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def built_in_procedure(self):
-            return self.getTypedRuleContext(expressParser.Built_in_procedureContext,0)
+            pass
 
 
         def procedure_ref(self):
-            return self.getTypedRuleContext(expressParser.Procedure_refContext,0)
+            pass
 
 
         def actual_parameter_list(self, i:int=None):
@@ -8268,7 +7524,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_procedure_call_stmt
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterProcedure_call_stmt" ):
@@ -8283,46 +7539,7 @@ class expressParser ( Parser ):
 
     def procedure_call_stmt(self):
 
-        localctx = expressParser.Procedure_call_stmtContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 240, self.RULE_procedure_call_stmt)
-        self._la = 0 # Token type
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 1076
-            self._errHandler.sync(self)
-            token = self._input.LA(1)
-            if token in [expressParser.INSERT, expressParser.REMOVE]:
-                self.state = 1074
-                self.built_in_procedure()
-                pass
-            elif token in [expressParser.SIMPLE_ID]:
-                self.state = 1075
-                self.procedure_ref()
-                pass
-            else:
-                raise NoViableAltException(self)
-
-            self.state = 1079 
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            while True:
-                self.state = 1078
-                self.actual_parameter_list()
-                self.state = 1081 
-                self._errHandler.sync(self)
-                _la = self._input.LA(1)
-                if not (_la==expressParser.T__1):
-                    break
-
-            self.state = 1083
-            self.match(expressParser.T__0)
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Procedure_declContext(ParserRuleContext):
@@ -8332,25 +7549,22 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def procedure_head(self):
-            return self.getTypedRuleContext(expressParser.Procedure_headContext,0)
+            pass
 
 
         def algorithm_head(self):
-            return self.getTypedRuleContext(expressParser.Algorithm_headContext,0)
+            pass
 
 
         def END_PROCEDURE(self):
-            return self.getToken(expressParser.END_PROCEDURE, 0)
+            pass
 
         def stmt(self, i:int=None):
-            if i is None:
-                return self.getTypedRuleContexts(expressParser.StmtContext)
-            else:
-                return self.getTypedRuleContext(expressParser.StmtContext,i)
+            pass
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_procedure_decl
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterProcedure_decl" ):
@@ -8365,36 +7579,7 @@ class expressParser ( Parser ):
 
     def procedure_decl(self):
 
-        localctx = expressParser.Procedure_declContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 242, self.RULE_procedure_decl)
-        self._la = 0 # Token type
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 1085
-            self.procedure_head()
-            self.state = 1086
-            self.algorithm_head()
-            self.state = 1090
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            while (((_la) & ~0x3f) == 0 and ((1 << _la) & ((1 << expressParser.T__0) | (1 << expressParser.ALIAS) | (1 << expressParser.BEGIN) | (1 << expressParser.CASE))) != 0) or ((((_la - 71)) & ~0x3f) == 0 and ((1 << (_la - 71)) & ((1 << (expressParser.ESCAPE - 71)) | (1 << (expressParser.IF - 71)) | (1 << (expressParser.INSERT - 71)) | (1 << (expressParser.REMOVE - 71)) | (1 << (expressParser.REPEAT - 71)) | (1 << (expressParser.RETURN - 71)) | (1 << (expressParser.SKIP_ - 71)))) != 0) or _la==expressParser.SIMPLE_ID:
-                self.state = 1087
-                self.stmt()
-                self.state = 1092
-                self._errHandler.sync(self)
-                _la = self._input.LA(1)
-
-            self.state = 1093
-            self.match(expressParser.END_PROCEDURE)
-            self.state = 1094
-            self.match(expressParser.T__0)
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Procedure_headContext(ParserRuleContext):
@@ -8404,27 +7589,21 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def PROCEDURE(self):
-            return self.getToken(expressParser.PROCEDURE, 0)
+            pass
 
         def procedure_id(self):
-            return self.getTypedRuleContext(expressParser.Procedure_idContext,0)
+            pass
 
 
         def formal_parameter(self, i:int=None):
-            if i is None:
-                return self.getTypedRuleContexts(expressParser.Formal_parameterContext)
-            else:
-                return self.getTypedRuleContext(expressParser.Formal_parameterContext,i)
+            pass
 
 
         def VAR(self, i:int=None):
-            if i is None:
-                return self.getTokens(expressParser.VAR)
-            else:
-                return self.getToken(expressParser.VAR, i)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_procedure_head
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterProcedure_head" ):
@@ -8439,64 +7618,7 @@ class expressParser ( Parser ):
 
     def procedure_head(self):
 
-        localctx = expressParser.Procedure_headContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 244, self.RULE_procedure_head)
-        self._la = 0 # Token type
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 1096
-            self.match(expressParser.PROCEDURE)
-            self.state = 1097
-            self.procedure_id()
-            self.state = 1115
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            if _la==expressParser.T__1:
-                self.state = 1098
-                self.match(expressParser.T__1)
-                self.state = 1100
-                self._errHandler.sync(self)
-                _la = self._input.LA(1)
-                if _la==expressParser.VAR:
-                    self.state = 1099
-                    self.match(expressParser.VAR)
-
-
-                self.state = 1102
-                self.formal_parameter()
-                self.state = 1110
-                self._errHandler.sync(self)
-                _la = self._input.LA(1)
-                while _la==expressParser.T__0:
-                    self.state = 1103
-                    self.match(expressParser.T__0)
-                    self.state = 1105
-                    self._errHandler.sync(self)
-                    _la = self._input.LA(1)
-                    if _la==expressParser.VAR:
-                        self.state = 1104
-                        self.match(expressParser.VAR)
-
-
-                    self.state = 1107
-                    self.formal_parameter()
-                    self.state = 1112
-                    self._errHandler.sync(self)
-                    _la = self._input.LA(1)
-
-                self.state = 1113
-                self.match(expressParser.T__3)
-
-
-            self.state = 1117
-            self.match(expressParser.T__0)
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Procedure_idContext(ParserRuleContext):
@@ -8506,10 +7628,10 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def SIMPLE_ID(self):
-            return self.getToken(expressParser.SIMPLE_ID, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_procedure_id
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterProcedure_id" ):
@@ -8524,19 +7646,7 @@ class expressParser ( Parser ):
 
     def procedure_id(self):
 
-        localctx = expressParser.Procedure_idContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 246, self.RULE_procedure_id)
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 1119
-            self.match(expressParser.SIMPLE_ID)
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Qualifiable_factorContext(ParserRuleContext):
@@ -8566,7 +7676,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_qualifiable_factor
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterQualifiable_factor" ):
@@ -8634,7 +7744,7 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def SELF(self):
-            return self.getToken(expressParser.SELF, 0)
+            pass
 
         def group_qualifier(self):
             return self.getTypedRuleContext(expressParser.Group_qualifierContext,0)
@@ -8645,7 +7755,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_qualified_attribute
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterQualified_attribute" ):
@@ -8698,7 +7808,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_qualifier
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterQualifier" ):
@@ -8753,7 +7863,7 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def QUERY(self):
-            return self.getToken(expressParser.QUERY, 0)
+            pass
 
         def variable_id(self):
             return self.getTypedRuleContext(expressParser.Variable_idContext,0)
@@ -8768,7 +7878,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_query_expression
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterQuery_expression" ):
@@ -8819,14 +7929,14 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def REAL(self):
-            return self.getToken(expressParser.REAL, 0)
+            pass
 
         def precision_spec(self):
             return self.getTypedRuleContext(expressParser.Precision_specContext,0)
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_real_type
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterReal_type" ):
@@ -8880,14 +7990,14 @@ class expressParser ( Parser ):
 
 
         def RENAMED(self):
-            return self.getToken(expressParser.RENAMED, 0)
+            pass
 
         def attribute_id(self):
             return self.getTypedRuleContext(expressParser.Attribute_idContext,0)
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_redeclared_attribute
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterRedeclared_attribute" ):
@@ -8943,7 +8053,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_referenced_attribute
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterReferenced_attribute" ):
@@ -8993,24 +8103,21 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def REFERENCE(self):
-            return self.getToken(expressParser.REFERENCE, 0)
+            pass
 
         def FROM(self):
-            return self.getToken(expressParser.FROM, 0)
+            pass
 
         def schema_ref(self):
-            return self.getTypedRuleContext(expressParser.Schema_refContext,0)
+            pass
 
 
         def resource_or_rename(self, i:int=None):
-            if i is None:
-                return self.getTypedRuleContexts(expressParser.Resource_or_renameContext)
-            else:
-                return self.getTypedRuleContext(expressParser.Resource_or_renameContext,i)
+            pass
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_reference_clause
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterReference_clause" ):
@@ -9025,50 +8132,7 @@ class expressParser ( Parser ):
 
     def reference_clause(self):
 
-        localctx = expressParser.Reference_clauseContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 262, self.RULE_reference_clause)
-        self._la = 0 # Token type
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 1162
-            self.match(expressParser.REFERENCE)
-            self.state = 1163
-            self.match(expressParser.FROM)
-            self.state = 1164
-            self.schema_ref()
-            self.state = 1176
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            if _la==expressParser.T__1:
-                self.state = 1165
-                self.match(expressParser.T__1)
-                self.state = 1166
-                self.resource_or_rename()
-                self.state = 1171
-                self._errHandler.sync(self)
-                _la = self._input.LA(1)
-                while _la==expressParser.T__2:
-                    self.state = 1167
-                    self.match(expressParser.T__2)
-                    self.state = 1168
-                    self.resource_or_rename()
-                    self.state = 1173
-                    self._errHandler.sync(self)
-                    _la = self._input.LA(1)
-
-                self.state = 1174
-                self.match(expressParser.T__3)
-
-
-            self.state = 1178
-            self.match(expressParser.T__0)
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Rel_opContext(ParserRuleContext):
@@ -9079,7 +8143,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_rel_op
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterRel_op" ):
@@ -9126,13 +8190,13 @@ class expressParser ( Parser ):
 
 
         def IN(self):
-            return self.getToken(expressParser.IN, 0)
+            pass
 
         def LIKE(self):
-            return self.getToken(expressParser.LIKE, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_rel_op_extended
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterRel_op_extended" ):
@@ -9199,7 +8263,7 @@ class expressParser ( Parser ):
 
 
         def procedure_id(self):
-            return self.getTypedRuleContext(expressParser.Procedure_idContext,0)
+            pass
 
 
         def type_id(self):
@@ -9207,7 +8271,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_rename_id
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterRename_id" ):
@@ -9222,50 +8286,7 @@ class expressParser ( Parser ):
 
     def rename_id(self):
 
-        localctx = expressParser.Rename_idContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 268, self.RULE_rename_id)
-        try:
-            self.state = 1192
-            self._errHandler.sync(self)
-            la_ = self._interp.adaptivePredict(self._input,102,self._ctx)
-            if la_ == 1:
-                self.enterOuterAlt(localctx, 1)
-                self.state = 1187
-                self.constant_id()
-                pass
-
-            elif la_ == 2:
-                self.enterOuterAlt(localctx, 2)
-                self.state = 1188
-                self.entity_id()
-                pass
-
-            elif la_ == 3:
-                self.enterOuterAlt(localctx, 3)
-                self.state = 1189
-                self.function_id()
-                pass
-
-            elif la_ == 4:
-                self.enterOuterAlt(localctx, 4)
-                self.state = 1190
-                self.procedure_id()
-                pass
-
-            elif la_ == 5:
-                self.enterOuterAlt(localctx, 5)
-                self.state = 1191
-                self.type_id()
-                pass
-
-
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Repeat_controlContext(ParserRuleContext):
@@ -9275,19 +8296,19 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def increment_control(self):
-            return self.getTypedRuleContext(expressParser.Increment_controlContext,0)
+            pass
 
 
         def while_control(self):
-            return self.getTypedRuleContext(expressParser.While_controlContext,0)
+            pass
 
 
         def until_control(self):
-            return self.getTypedRuleContext(expressParser.Until_controlContext,0)
+            pass
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_repeat_control
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterRepeat_control" ):
@@ -9302,42 +8323,7 @@ class expressParser ( Parser ):
 
     def repeat_control(self):
 
-        localctx = expressParser.Repeat_controlContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 270, self.RULE_repeat_control)
-        self._la = 0 # Token type
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 1195
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            if _la==expressParser.SIMPLE_ID:
-                self.state = 1194
-                self.increment_control()
-
-
-            self.state = 1198
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            if _la==expressParser.WHILE:
-                self.state = 1197
-                self.while_control()
-
-
-            self.state = 1201
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            if _la==expressParser.UNTIL:
-                self.state = 1200
-                self.until_control()
-
-
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Repeat_stmtContext(ParserRuleContext):
@@ -9347,24 +8333,21 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def REPEAT(self):
-            return self.getToken(expressParser.REPEAT, 0)
+            pass
 
         def repeat_control(self):
-            return self.getTypedRuleContext(expressParser.Repeat_controlContext,0)
+            pass
 
 
         def END_REPEAT(self):
-            return self.getToken(expressParser.END_REPEAT, 0)
+            pass
 
         def stmt(self, i:int=None):
-            if i is None:
-                return self.getTypedRuleContexts(expressParser.StmtContext)
-            else:
-                return self.getTypedRuleContext(expressParser.StmtContext,i)
+            pass
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_repeat_stmt
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterRepeat_stmt" ):
@@ -9379,40 +8362,7 @@ class expressParser ( Parser ):
 
     def repeat_stmt(self):
 
-        localctx = expressParser.Repeat_stmtContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 272, self.RULE_repeat_stmt)
-        self._la = 0 # Token type
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 1203
-            self.match(expressParser.REPEAT)
-            self.state = 1204
-            self.repeat_control()
-            self.state = 1205
-            self.match(expressParser.T__0)
-            self.state = 1207 
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            while True:
-                self.state = 1206
-                self.stmt()
-                self.state = 1209 
-                self._errHandler.sync(self)
-                _la = self._input.LA(1)
-                if not ((((_la) & ~0x3f) == 0 and ((1 << _la) & ((1 << expressParser.T__0) | (1 << expressParser.ALIAS) | (1 << expressParser.BEGIN) | (1 << expressParser.CASE))) != 0) or ((((_la - 71)) & ~0x3f) == 0 and ((1 << (_la - 71)) & ((1 << (expressParser.ESCAPE - 71)) | (1 << (expressParser.IF - 71)) | (1 << (expressParser.INSERT - 71)) | (1 << (expressParser.REMOVE - 71)) | (1 << (expressParser.REPEAT - 71)) | (1 << (expressParser.RETURN - 71)) | (1 << (expressParser.SKIP_ - 71)))) != 0) or _la==expressParser.SIMPLE_ID):
-                    break
-
-            self.state = 1211
-            self.match(expressParser.END_REPEAT)
-            self.state = 1212
-            self.match(expressParser.T__0)
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class RepetitionContext(ParserRuleContext):
@@ -9426,7 +8376,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_repetition
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterRepetition" ):
@@ -9463,18 +8413,18 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def resource_ref(self):
-            return self.getTypedRuleContext(expressParser.Resource_refContext,0)
+            pass
 
 
         def AS(self):
-            return self.getToken(expressParser.AS, 0)
+            pass
 
         def rename_id(self):
-            return self.getTypedRuleContext(expressParser.Rename_idContext,0)
+            pass
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_resource_or_rename
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterResource_or_rename" ):
@@ -9489,30 +8439,7 @@ class expressParser ( Parser ):
 
     def resource_or_rename(self):
 
-        localctx = expressParser.Resource_or_renameContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 276, self.RULE_resource_or_rename)
-        self._la = 0 # Token type
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 1216
-            self.resource_ref()
-            self.state = 1219
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            if _la==expressParser.AS:
-                self.state = 1217
-                self.match(expressParser.AS)
-                self.state = 1218
-                self.rename_id()
-
-
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Resource_refContext(ParserRuleContext):
@@ -9534,7 +8461,7 @@ class expressParser ( Parser ):
 
 
         def procedure_ref(self):
-            return self.getTypedRuleContext(expressParser.Procedure_refContext,0)
+            pass
 
 
         def type_ref(self):
@@ -9542,7 +8469,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_resource_ref
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterResource_ref" ):
@@ -9557,50 +8484,7 @@ class expressParser ( Parser ):
 
     def resource_ref(self):
 
-        localctx = expressParser.Resource_refContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 278, self.RULE_resource_ref)
-        try:
-            self.state = 1226
-            self._errHandler.sync(self)
-            la_ = self._interp.adaptivePredict(self._input,108,self._ctx)
-            if la_ == 1:
-                self.enterOuterAlt(localctx, 1)
-                self.state = 1221
-                self.constant_ref()
-                pass
-
-            elif la_ == 2:
-                self.enterOuterAlt(localctx, 2)
-                self.state = 1222
-                self.entity_ref()
-                pass
-
-            elif la_ == 3:
-                self.enterOuterAlt(localctx, 3)
-                self.state = 1223
-                self.function_ref()
-                pass
-
-            elif la_ == 4:
-                self.enterOuterAlt(localctx, 4)
-                self.state = 1224
-                self.procedure_ref()
-                pass
-
-            elif la_ == 5:
-                self.enterOuterAlt(localctx, 5)
-                self.state = 1225
-                self.type_ref()
-                pass
-
-
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Return_stmtContext(ParserRuleContext):
@@ -9610,14 +8494,14 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def RETURN(self):
-            return self.getToken(expressParser.RETURN, 0)
+            pass
 
         def expression(self):
             return self.getTypedRuleContext(expressParser.ExpressionContext,0)
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_return_stmt
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterReturn_stmt" ):
@@ -9632,34 +8516,7 @@ class expressParser ( Parser ):
 
     def return_stmt(self):
 
-        localctx = expressParser.Return_stmtContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 280, self.RULE_return_stmt)
-        self._la = 0 # Token type
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 1228
-            self.match(expressParser.RETURN)
-            self.state = 1233
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            if _la==expressParser.T__1:
-                self.state = 1229
-                self.match(expressParser.T__1)
-                self.state = 1230
-                self.expression()
-                self.state = 1231
-                self.match(expressParser.T__3)
-
-
-            self.state = 1235
-            self.match(expressParser.T__0)
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Rule_declContext(ParserRuleContext):
@@ -9669,11 +8526,11 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def rule_head(self):
-            return self.getTypedRuleContext(expressParser.Rule_headContext,0)
+            pass
 
 
         def algorithm_head(self):
-            return self.getTypedRuleContext(expressParser.Algorithm_headContext,0)
+            pass
 
 
         def where_clause(self):
@@ -9681,17 +8538,14 @@ class expressParser ( Parser ):
 
 
         def END_RULE(self):
-            return self.getToken(expressParser.END_RULE, 0)
+            pass
 
         def stmt(self, i:int=None):
-            if i is None:
-                return self.getTypedRuleContexts(expressParser.StmtContext)
-            else:
-                return self.getTypedRuleContext(expressParser.StmtContext,i)
+            pass
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_rule_decl
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterRule_decl" ):
@@ -9706,38 +8560,7 @@ class expressParser ( Parser ):
 
     def rule_decl(self):
 
-        localctx = expressParser.Rule_declContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 282, self.RULE_rule_decl)
-        self._la = 0 # Token type
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 1237
-            self.rule_head()
-            self.state = 1238
-            self.algorithm_head()
-            self.state = 1242
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            while (((_la) & ~0x3f) == 0 and ((1 << _la) & ((1 << expressParser.T__0) | (1 << expressParser.ALIAS) | (1 << expressParser.BEGIN) | (1 << expressParser.CASE))) != 0) or ((((_la - 71)) & ~0x3f) == 0 and ((1 << (_la - 71)) & ((1 << (expressParser.ESCAPE - 71)) | (1 << (expressParser.IF - 71)) | (1 << (expressParser.INSERT - 71)) | (1 << (expressParser.REMOVE - 71)) | (1 << (expressParser.REPEAT - 71)) | (1 << (expressParser.RETURN - 71)) | (1 << (expressParser.SKIP_ - 71)))) != 0) or _la==expressParser.SIMPLE_ID:
-                self.state = 1239
-                self.stmt()
-                self.state = 1244
-                self._errHandler.sync(self)
-                _la = self._input.LA(1)
-
-            self.state = 1245
-            self.where_clause()
-            self.state = 1246
-            self.match(expressParser.END_RULE)
-            self.state = 1247
-            self.match(expressParser.T__0)
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Rule_headContext(ParserRuleContext):
@@ -9747,14 +8570,14 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def RULE(self):
-            return self.getToken(expressParser.RULE, 0)
+            pass
 
         def rule_id(self):
-            return self.getTypedRuleContext(expressParser.Rule_idContext,0)
+            pass
 
 
         def FOR(self):
-            return self.getToken(expressParser.FOR, 0)
+            pass
 
         def entity_ref(self, i:int=None):
             if i is None:
@@ -9764,7 +8587,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_rule_head
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterRule_head" ):
@@ -9779,44 +8602,7 @@ class expressParser ( Parser ):
 
     def rule_head(self):
 
-        localctx = expressParser.Rule_headContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 284, self.RULE_rule_head)
-        self._la = 0 # Token type
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 1249
-            self.match(expressParser.RULE)
-            self.state = 1250
-            self.rule_id()
-            self.state = 1251
-            self.match(expressParser.FOR)
-            self.state = 1252
-            self.match(expressParser.T__1)
-            self.state = 1253
-            self.entity_ref()
-            self.state = 1258
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            while _la==expressParser.T__2:
-                self.state = 1254
-                self.match(expressParser.T__2)
-                self.state = 1255
-                self.entity_ref()
-                self.state = 1260
-                self._errHandler.sync(self)
-                _la = self._input.LA(1)
-
-            self.state = 1261
-            self.match(expressParser.T__3)
-            self.state = 1262
-            self.match(expressParser.T__0)
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Rule_idContext(ParserRuleContext):
@@ -9826,10 +8612,10 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def SIMPLE_ID(self):
-            return self.getToken(expressParser.SIMPLE_ID, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_rule_id
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterRule_id" ):
@@ -9844,19 +8630,7 @@ class expressParser ( Parser ):
 
     def rule_id(self):
 
-        localctx = expressParser.Rule_idContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 286, self.RULE_rule_id)
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 1264
-            self.match(expressParser.SIMPLE_ID)
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Rule_label_idContext(ParserRuleContext):
@@ -9866,10 +8640,10 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def SIMPLE_ID(self):
-            return self.getToken(expressParser.SIMPLE_ID, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_rule_label_id
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterRule_label_id" ):
@@ -9906,10 +8680,7 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def interface_specification(self, i:int=None):
-            if i is None:
-                return self.getTypedRuleContexts(expressParser.Interface_specificationContext)
-            else:
-                return self.getTypedRuleContext(expressParser.Interface_specificationContext,i)
+            pass
 
 
         def constant_decl(self):
@@ -9917,21 +8688,15 @@ class expressParser ( Parser ):
 
 
         def declaration(self, i:int=None):
-            if i is None:
-                return self.getTypedRuleContexts(expressParser.DeclarationContext)
-            else:
-                return self.getTypedRuleContext(expressParser.DeclarationContext,i)
+            pass
 
 
         def rule_decl(self, i:int=None):
-            if i is None:
-                return self.getTypedRuleContexts(expressParser.Rule_declContext)
-            else:
-                return self.getTypedRuleContext(expressParser.Rule_declContext,i)
+            pass
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_schema_body
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterSchema_body" ):
@@ -9946,58 +8711,7 @@ class expressParser ( Parser ):
 
     def schema_body(self):
 
-        localctx = expressParser.Schema_bodyContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 290, self.RULE_schema_body)
-        self._la = 0 # Token type
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 1271
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            while _la==expressParser.REFERENCE or _la==expressParser.USE:
-                self.state = 1268
-                self.interface_specification()
-                self.state = 1273
-                self._errHandler.sync(self)
-                _la = self._input.LA(1)
-
-            self.state = 1275
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            if _la==expressParser.CONSTANT:
-                self.state = 1274
-                self.constant_decl()
-
-
-            self.state = 1281
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            while ((((_la - 69)) & ~0x3f) == 0 and ((1 << (_la - 69)) & ((1 << (expressParser.ENTITY - 69)) | (1 << (expressParser.FUNCTION - 69)) | (1 << (expressParser.PROCEDURE - 69)) | (1 << (expressParser.RULE - 69)) | (1 << (expressParser.SUBTYPE_CONSTRAINT - 69)))) != 0) or _la==expressParser.TYPE:
-                self.state = 1279
-                self._errHandler.sync(self)
-                token = self._input.LA(1)
-                if token in [expressParser.ENTITY, expressParser.FUNCTION, expressParser.PROCEDURE, expressParser.SUBTYPE_CONSTRAINT, expressParser.TYPE]:
-                    self.state = 1277
-                    self.declaration()
-                    pass
-                elif token in [expressParser.RULE]:
-                    self.state = 1278
-                    self.rule_decl()
-                    pass
-                else:
-                    raise NoViableAltException(self)
-
-                self.state = 1283
-                self._errHandler.sync(self)
-                _la = self._input.LA(1)
-
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Schema_declContext(ParserRuleContext):
@@ -10007,25 +8721,25 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def SCHEMA(self):
-            return self.getToken(expressParser.SCHEMA, 0)
+            pass
 
         def schema_id(self):
-            return self.getTypedRuleContext(expressParser.Schema_idContext,0)
+            pass
 
 
         def schema_body(self):
-            return self.getTypedRuleContext(expressParser.Schema_bodyContext,0)
+            pass
 
 
         def END_SCHEMA(self):
-            return self.getToken(expressParser.END_SCHEMA, 0)
+            pass
 
         def schema_version_id(self):
-            return self.getTypedRuleContext(expressParser.Schema_version_idContext,0)
+            pass
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_schema_decl
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterSchema_decl" ):
@@ -10040,38 +8754,7 @@ class expressParser ( Parser ):
 
     def schema_decl(self):
 
-        localctx = expressParser.Schema_declContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 292, self.RULE_schema_decl)
-        self._la = 0 # Token type
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 1284
-            self.match(expressParser.SCHEMA)
-            self.state = 1285
-            self.schema_id()
-            self.state = 1287
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            if _la==expressParser.ENCODED_STRING_LITERAL or _la==expressParser.SIMPLE_STRING_LITERAL:
-                self.state = 1286
-                self.schema_version_id()
-
-
-            self.state = 1289
-            self.match(expressParser.T__0)
-            self.state = 1290
-            self.schema_body()
-            self.state = 1291
-            self.match(expressParser.END_SCHEMA)
-            self.state = 1292
-            self.match(expressParser.T__0)
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Schema_idContext(ParserRuleContext):
@@ -10081,10 +8764,10 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def SIMPLE_ID(self):
-            return self.getToken(expressParser.SIMPLE_ID, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_schema_id
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterSchema_id" ):
@@ -10099,19 +8782,7 @@ class expressParser ( Parser ):
 
     def schema_id(self):
 
-        localctx = expressParser.Schema_idContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 294, self.RULE_schema_id)
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 1294
-            self.match(expressParser.SIMPLE_ID)
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Schema_version_idContext(ParserRuleContext):
@@ -10125,7 +8796,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_schema_version_id
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterSchema_version_id" ):
@@ -10140,19 +8811,7 @@ class expressParser ( Parser ):
 
     def schema_version_id(self):
 
-        localctx = expressParser.Schema_version_idContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 296, self.RULE_schema_version_id)
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 1296
-            self.string_literal()
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class SelectorContext(ParserRuleContext):
@@ -10166,7 +8825,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_selector
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterSelector" ):
@@ -10181,19 +8840,7 @@ class expressParser ( Parser ):
 
     def selector(self):
 
-        localctx = expressParser.SelectorContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 298, self.RULE_selector)
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 1298
-            self.expression()
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Select_extensionContext(ParserRuleContext):
@@ -10203,21 +8850,21 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def BASED_ON(self):
-            return self.getToken(expressParser.BASED_ON, 0)
+            pass
 
         def type_ref(self):
             return self.getTypedRuleContext(expressParser.Type_refContext,0)
 
 
         def WITH(self):
-            return self.getToken(expressParser.WITH, 0)
+            pass
 
         def select_list(self):
             return self.getTypedRuleContext(expressParser.Select_listContext,0)
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_select_extension
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterSelect_extension" ):
@@ -10274,7 +8921,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_select_list
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterSelect_list" ):
@@ -10328,10 +8975,10 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def SELECT(self):
-            return self.getToken(expressParser.SELECT, 0)
+            pass
 
         def EXTENSIBLE(self):
-            return self.getToken(expressParser.EXTENSIBLE, 0)
+            pass
 
         def select_list(self):
             return self.getTypedRuleContext(expressParser.Select_listContext,0)
@@ -10342,10 +8989,10 @@ class expressParser ( Parser ):
 
 
         def GENERIC_ENTITY(self):
-            return self.getToken(expressParser.GENERIC_ENTITY, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_select_type
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterSelect_type" ):
@@ -10414,10 +9061,10 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def SET(self):
-            return self.getToken(expressParser.SET, 0)
+            pass
 
         def OF(self):
-            return self.getToken(expressParser.OF, 0)
+            pass
 
         def instantiable_type(self):
             return self.getTypedRuleContext(expressParser.Instantiable_typeContext,0)
@@ -10428,7 +9075,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_set_type
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterSet_type" ):
@@ -10492,7 +9139,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_simple_expression
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterSimple_expression" ):
@@ -10574,7 +9221,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_simple_factor
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterSimple_factor" ):
@@ -10701,7 +9348,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_simple_types
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterSimple_types" ):
@@ -10776,10 +9423,10 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def SKIP_(self):
-            return self.getToken(expressParser.SKIP_, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_skip_stmt
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterSkip_stmt" ):
@@ -10794,21 +9441,7 @@ class expressParser ( Parser ):
 
     def skip_stmt(self):
 
-        localctx = expressParser.Skip_stmtContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 314, self.RULE_skip_stmt)
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 1370
-            self.match(expressParser.SKIP_)
-            self.state = 1371
-            self.match(expressParser.T__0)
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class StmtContext(ParserRuleContext):
@@ -10818,51 +9451,51 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def alias_stmt(self):
-            return self.getTypedRuleContext(expressParser.Alias_stmtContext,0)
+            pass
 
 
         def assignment_stmt(self):
-            return self.getTypedRuleContext(expressParser.Assignment_stmtContext,0)
+            pass
 
 
         def case_stmt(self):
-            return self.getTypedRuleContext(expressParser.Case_stmtContext,0)
+            pass
 
 
         def compound_stmt(self):
-            return self.getTypedRuleContext(expressParser.Compound_stmtContext,0)
+            pass
 
 
         def escape_stmt(self):
-            return self.getTypedRuleContext(expressParser.Escape_stmtContext,0)
+            pass
 
 
         def if_stmt(self):
-            return self.getTypedRuleContext(expressParser.If_stmtContext,0)
+            pass
 
 
         def null_stmt(self):
-            return self.getTypedRuleContext(expressParser.Null_stmtContext,0)
+            pass
 
 
         def procedure_call_stmt(self):
-            return self.getTypedRuleContext(expressParser.Procedure_call_stmtContext,0)
+            pass
 
 
         def repeat_stmt(self):
-            return self.getTypedRuleContext(expressParser.Repeat_stmtContext,0)
+            pass
 
 
         def return_stmt(self):
-            return self.getTypedRuleContext(expressParser.Return_stmtContext,0)
+            pass
 
 
         def skip_stmt(self):
-            return self.getTypedRuleContext(expressParser.Skip_stmtContext,0)
+            pass
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_stmt
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterStmt" ):
@@ -10877,86 +9510,7 @@ class expressParser ( Parser ):
 
     def stmt(self):
 
-        localctx = expressParser.StmtContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 316, self.RULE_stmt)
-        try:
-            self.state = 1384
-            self._errHandler.sync(self)
-            la_ = self._interp.adaptivePredict(self._input,128,self._ctx)
-            if la_ == 1:
-                self.enterOuterAlt(localctx, 1)
-                self.state = 1373
-                self.alias_stmt()
-                pass
-
-            elif la_ == 2:
-                self.enterOuterAlt(localctx, 2)
-                self.state = 1374
-                self.assignment_stmt()
-                pass
-
-            elif la_ == 3:
-                self.enterOuterAlt(localctx, 3)
-                self.state = 1375
-                self.case_stmt()
-                pass
-
-            elif la_ == 4:
-                self.enterOuterAlt(localctx, 4)
-                self.state = 1376
-                self.compound_stmt()
-                pass
-
-            elif la_ == 5:
-                self.enterOuterAlt(localctx, 5)
-                self.state = 1377
-                self.escape_stmt()
-                pass
-
-            elif la_ == 6:
-                self.enterOuterAlt(localctx, 6)
-                self.state = 1378
-                self.if_stmt()
-                pass
-
-            elif la_ == 7:
-                self.enterOuterAlt(localctx, 7)
-                self.state = 1379
-                self.null_stmt()
-                pass
-
-            elif la_ == 8:
-                self.enterOuterAlt(localctx, 8)
-                self.state = 1380
-                self.procedure_call_stmt()
-                pass
-
-            elif la_ == 9:
-                self.enterOuterAlt(localctx, 9)
-                self.state = 1381
-                self.repeat_stmt()
-                pass
-
-            elif la_ == 10:
-                self.enterOuterAlt(localctx, 10)
-                self.state = 1382
-                self.return_stmt()
-                pass
-
-            elif la_ == 11:
-                self.enterOuterAlt(localctx, 11)
-                self.state = 1383
-                self.skip_stmt()
-                pass
-
-
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class String_literalContext(ParserRuleContext):
@@ -10966,13 +9520,13 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def SIMPLE_STRING_LITERAL(self):
-            return self.getToken(expressParser.SIMPLE_STRING_LITERAL, 0)
+            pass
 
         def ENCODED_STRING_LITERAL(self):
-            return self.getToken(expressParser.ENCODED_STRING_LITERAL, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_string_literal
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterString_literal" ):
@@ -11015,14 +9569,14 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def STRING(self):
-            return self.getToken(expressParser.STRING, 0)
+            pass
 
         def width_spec(self):
             return self.getTypedRuleContext(expressParser.Width_specContext,0)
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_string_type
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterString_type" ):
@@ -11076,7 +9630,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_subsuper
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterSubsuper" ):
@@ -11128,14 +9682,14 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def OF(self):
-            return self.getToken(expressParser.OF, 0)
+            pass
 
         def supertype_expression(self):
             return self.getTypedRuleContext(expressParser.Supertype_expressionContext,0)
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_subtype_constraint
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterSubtype_constraint" ):
@@ -11178,11 +9732,11 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def abstract_supertype(self):
-            return self.getTypedRuleContext(expressParser.Abstract_supertypeContext,0)
+            pass
 
 
         def total_over(self):
-            return self.getTypedRuleContext(expressParser.Total_overContext,0)
+            pass
 
 
         def supertype_expression(self):
@@ -11190,7 +9744,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_subtype_constraint_body
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterSubtype_constraint_body" ):
@@ -11205,44 +9759,7 @@ class expressParser ( Parser ):
 
     def subtype_constraint_body(self):
 
-        localctx = expressParser.Subtype_constraint_bodyContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 326, self.RULE_subtype_constraint_body)
-        self._la = 0 # Token type
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 1404
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            if _la==expressParser.ABSTRACT:
-                self.state = 1403
-                self.abstract_supertype()
-
-
-            self.state = 1407
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            if _la==expressParser.TOTAL_OVER:
-                self.state = 1406
-                self.total_over()
-
-
-            self.state = 1412
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            if _la==expressParser.T__1 or _la==expressParser.ONEOF or _la==expressParser.SIMPLE_ID:
-                self.state = 1409
-                self.supertype_expression()
-                self.state = 1410
-                self.match(expressParser.T__0)
-
-
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Subtype_constraint_declContext(ParserRuleContext):
@@ -11252,18 +9769,18 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def subtype_constraint_head(self):
-            return self.getTypedRuleContext(expressParser.Subtype_constraint_headContext,0)
+            pass
 
 
         def subtype_constraint_body(self):
-            return self.getTypedRuleContext(expressParser.Subtype_constraint_bodyContext,0)
+            pass
 
 
         def END_SUBTYPE_CONSTRAINT(self):
-            return self.getToken(expressParser.END_SUBTYPE_CONSTRAINT, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_subtype_constraint_decl
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterSubtype_constraint_decl" ):
@@ -11278,25 +9795,7 @@ class expressParser ( Parser ):
 
     def subtype_constraint_decl(self):
 
-        localctx = expressParser.Subtype_constraint_declContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 328, self.RULE_subtype_constraint_decl)
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 1414
-            self.subtype_constraint_head()
-            self.state = 1415
-            self.subtype_constraint_body()
-            self.state = 1416
-            self.match(expressParser.END_SUBTYPE_CONSTRAINT)
-            self.state = 1417
-            self.match(expressParser.T__0)
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Subtype_constraint_headContext(ParserRuleContext):
@@ -11306,21 +9805,21 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def SUBTYPE_CONSTRAINT(self):
-            return self.getToken(expressParser.SUBTYPE_CONSTRAINT, 0)
+            pass
 
         def subtype_constraint_id(self):
-            return self.getTypedRuleContext(expressParser.Subtype_constraint_idContext,0)
+            pass
 
 
         def FOR(self):
-            return self.getToken(expressParser.FOR, 0)
+            pass
 
         def entity_ref(self):
             return self.getTypedRuleContext(expressParser.Entity_refContext,0)
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_subtype_constraint_head
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterSubtype_constraint_head" ):
@@ -11335,27 +9834,7 @@ class expressParser ( Parser ):
 
     def subtype_constraint_head(self):
 
-        localctx = expressParser.Subtype_constraint_headContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 330, self.RULE_subtype_constraint_head)
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 1419
-            self.match(expressParser.SUBTYPE_CONSTRAINT)
-            self.state = 1420
-            self.subtype_constraint_id()
-            self.state = 1421
-            self.match(expressParser.FOR)
-            self.state = 1422
-            self.entity_ref()
-            self.state = 1423
-            self.match(expressParser.T__0)
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Subtype_constraint_idContext(ParserRuleContext):
@@ -11365,10 +9844,10 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def SIMPLE_ID(self):
-            return self.getToken(expressParser.SIMPLE_ID, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_subtype_constraint_id
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterSubtype_constraint_id" ):
@@ -11383,19 +9862,7 @@ class expressParser ( Parser ):
 
     def subtype_constraint_id(self):
 
-        localctx = expressParser.Subtype_constraint_idContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 332, self.RULE_subtype_constraint_id)
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 1425
-            self.match(expressParser.SIMPLE_ID)
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Subtype_declarationContext(ParserRuleContext):
@@ -11405,10 +9872,10 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def SUBTYPE(self):
-            return self.getToken(expressParser.SUBTYPE, 0)
+            pass
 
         def OF(self):
-            return self.getToken(expressParser.OF, 0)
+            pass
 
         def entity_ref(self, i:int=None):
             if i is None:
@@ -11418,7 +9885,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_subtype_declaration
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterSubtype_declaration" ):
@@ -11488,7 +9955,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_supertype_constraint
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterSupertype_constraint" ):
@@ -11551,13 +10018,10 @@ class expressParser ( Parser ):
 
 
         def ANDOR(self, i:int=None):
-            if i is None:
-                return self.getTokens(expressParser.ANDOR)
-            else:
-                return self.getToken(expressParser.ANDOR, i)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_supertype_expression
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterSupertype_expression" ):
@@ -11614,13 +10078,10 @@ class expressParser ( Parser ):
 
 
         def AND(self, i:int=None):
-            if i is None:
-                return self.getTokens(expressParser.AND)
-            else:
-                return self.getToken(expressParser.AND, i)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_supertype_factor
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterSupertype_factor" ):
@@ -11670,14 +10131,14 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def SUPERTYPE(self):
-            return self.getToken(expressParser.SUPERTYPE, 0)
+            pass
 
         def subtype_constraint(self):
             return self.getTypedRuleContext(expressParser.Subtype_constraintContext,0)
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_supertype_rule
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterSupertype_rule" ):
@@ -11728,7 +10189,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_supertype_term
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterSupertype_term" ):
@@ -11787,14 +10248,11 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def schema_decl(self, i:int=None):
-            if i is None:
-                return self.getTypedRuleContexts(expressParser.Schema_declContext)
-            else:
-                return self.getTypedRuleContext(expressParser.Schema_declContext,i)
+            pass
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_syntax
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterSyntax" ):
@@ -11809,30 +10267,7 @@ class expressParser ( Parser ):
 
     def syntax(self):
 
-        localctx = expressParser.SyntaxContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 346, self.RULE_syntax)
-        self._la = 0 # Token type
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 1473 
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            while True:
-                self.state = 1472
-                self.schema_decl()
-                self.state = 1475 
-                self._errHandler.sync(self)
-                _la = self._input.LA(1)
-                if not (_la==expressParser.SCHEMA):
-                    break
-
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class TermContext(ParserRuleContext):
@@ -11856,7 +10291,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_term
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterTerm" ):
@@ -11906,7 +10341,7 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def TOTAL_OVER(self):
-            return self.getToken(expressParser.TOTAL_OVER, 0)
+            pass
 
         def entity_ref(self, i:int=None):
             if i is None:
@@ -11916,7 +10351,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_total_over
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterTotal_over" ):
@@ -11931,40 +10366,7 @@ class expressParser ( Parser ):
 
     def total_over(self):
 
-        localctx = expressParser.Total_overContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 350, self.RULE_total_over)
-        self._la = 0 # Token type
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 1486
-            self.match(expressParser.TOTAL_OVER)
-            self.state = 1487
-            self.match(expressParser.T__1)
-            self.state = 1488
-            self.entity_ref()
-            self.state = 1493
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            while _la==expressParser.T__2:
-                self.state = 1489
-                self.match(expressParser.T__2)
-                self.state = 1490
-                self.entity_ref()
-                self.state = 1495
-                self._errHandler.sync(self)
-                _la = self._input.LA(1)
-
-            self.state = 1496
-            self.match(expressParser.T__3)
-            self.state = 1497
-            self.match(expressParser.T__0)
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Type_declContext(ParserRuleContext):
@@ -11974,7 +10376,7 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def TYPE(self):
-            return self.getToken(expressParser.TYPE, 0)
+            pass
 
         def type_id(self):
             return self.getTypedRuleContext(expressParser.Type_idContext,0)
@@ -11985,14 +10387,14 @@ class expressParser ( Parser ):
 
 
         def END_TYPE(self):
-            return self.getToken(expressParser.END_TYPE, 0)
+            pass
 
         def where_clause(self):
             return self.getTypedRuleContext(expressParser.Where_clauseContext,0)
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_type_decl
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterType_decl" ):
@@ -12050,10 +10452,10 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def SIMPLE_ID(self):
-            return self.getToken(expressParser.SIMPLE_ID, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_type_id
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterType_id" ):
@@ -12098,7 +10500,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_type_label
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterType_label" ):
@@ -12148,10 +10550,10 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def SIMPLE_ID(self):
-            return self.getToken(expressParser.SIMPLE_ID, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_type_label_id
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterType_label_id" ):
@@ -12188,10 +10590,10 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def NOT(self):
-            return self.getToken(expressParser.NOT, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_unary_op
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterUnary_op" ):
@@ -12242,7 +10644,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_underlying_type
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterUnderlying_type" ):
@@ -12292,7 +10694,7 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def UNIQUE(self):
-            return self.getToken(expressParser.UNIQUE, 0)
+            pass
 
         def unique_rule(self, i:int=None):
             if i is None:
@@ -12302,7 +10704,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_unique_clause
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterUnique_clause" ):
@@ -12365,7 +10767,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_unique_rule
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterUnique_rule" ):
@@ -12425,14 +10827,14 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def UNTIL(self):
-            return self.getToken(expressParser.UNTIL, 0)
+            pass
 
         def logical_expression(self):
             return self.getTypedRuleContext(expressParser.Logical_expressionContext,0)
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_until_control
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterUntil_control" ):
@@ -12447,21 +10849,7 @@ class expressParser ( Parser ):
 
     def until_control(self):
 
-        localctx = expressParser.Until_controlContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 368, self.RULE_until_control)
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 1545
-            self.match(expressParser.UNTIL)
-            self.state = 1546
-            self.logical_expression()
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Use_clauseContext(ParserRuleContext):
@@ -12471,24 +10859,21 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def USE(self):
-            return self.getToken(expressParser.USE, 0)
+            pass
 
         def FROM(self):
-            return self.getToken(expressParser.FROM, 0)
+            pass
 
         def schema_ref(self):
-            return self.getTypedRuleContext(expressParser.Schema_refContext,0)
+            pass
 
 
         def named_type_or_rename(self, i:int=None):
-            if i is None:
-                return self.getTypedRuleContexts(expressParser.Named_type_or_renameContext)
-            else:
-                return self.getTypedRuleContext(expressParser.Named_type_or_renameContext,i)
+            pass
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_use_clause
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterUse_clause" ):
@@ -12503,50 +10888,7 @@ class expressParser ( Parser ):
 
     def use_clause(self):
 
-        localctx = expressParser.Use_clauseContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 370, self.RULE_use_clause)
-        self._la = 0 # Token type
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 1548
-            self.match(expressParser.USE)
-            self.state = 1549
-            self.match(expressParser.FROM)
-            self.state = 1550
-            self.schema_ref()
-            self.state = 1562
-            self._errHandler.sync(self)
-            _la = self._input.LA(1)
-            if _la==expressParser.T__1:
-                self.state = 1551
-                self.match(expressParser.T__1)
-                self.state = 1552
-                self.named_type_or_rename()
-                self.state = 1557
-                self._errHandler.sync(self)
-                _la = self._input.LA(1)
-                while _la==expressParser.T__2:
-                    self.state = 1553
-                    self.match(expressParser.T__2)
-                    self.state = 1554
-                    self.named_type_or_rename()
-                    self.state = 1559
-                    self._errHandler.sync(self)
-                    _la = self._input.LA(1)
-
-                self.state = 1560
-                self.match(expressParser.T__3)
-
-
-            self.state = 1564
-            self.match(expressParser.T__0)
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class Variable_idContext(ParserRuleContext):
@@ -12556,10 +10898,10 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def SIMPLE_ID(self):
-            return self.getToken(expressParser.SIMPLE_ID, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_variable_id
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterVariable_id" ):
@@ -12596,7 +10938,7 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def WHERE(self):
-            return self.getToken(expressParser.WHERE, 0)
+            pass
 
         def domain_rule(self, i:int=None):
             if i is None:
@@ -12606,7 +10948,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_where_clause
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterWhere_clause" ):
@@ -12658,14 +11000,14 @@ class expressParser ( Parser ):
             self.parser = parser
 
         def WHILE(self):
-            return self.getToken(expressParser.WHILE, 0)
+            pass
 
         def logical_expression(self):
             return self.getTypedRuleContext(expressParser.Logical_expressionContext,0)
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_while_control
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterWhile_control" ):
@@ -12680,21 +11022,7 @@ class expressParser ( Parser ):
 
     def while_control(self):
 
-        localctx = expressParser.While_controlContext(self, self._ctx, self.state)
-        self.enterRule(localctx, 376, self.RULE_while_control)
-        try:
-            self.enterOuterAlt(localctx, 1)
-            self.state = 1576
-            self.match(expressParser.WHILE)
-            self.state = 1577
-            self.logical_expression()
-        except RecognitionException as re:
-            localctx.exception = re
-            self._errHandler.reportError(self, re)
-            self._errHandler.recover(self, re)
-        finally:
-            self.exitRule()
-        return localctx
+        pass
 
 
     class WidthContext(ParserRuleContext):
@@ -12708,7 +11036,7 @@ class expressParser ( Parser ):
 
 
         def getRuleIndex(self):
-            return expressParser.RULE_width
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterWidth" ):
@@ -12749,10 +11077,10 @@ class expressParser ( Parser ):
 
 
         def FIXED(self):
-            return self.getToken(expressParser.FIXED, 0)
+            pass
 
         def getRuleIndex(self):
-            return expressParser.RULE_width_spec
+            pass
 
         def enterRule(self, listener:ParseTreeListener):
             if hasattr( listener, "enterWidth_spec" ):

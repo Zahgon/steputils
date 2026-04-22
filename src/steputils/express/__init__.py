@@ -6,9 +6,7 @@ from .expressParser import expressParser
 
 
 def tokens(text):
-    stream = antlr4.InputStream(text)
-    lexer = expressLexer(stream)
-    return antlr4.CommonTokenStream(lexer)
+    pass
 
 
 class Parser:
@@ -16,4 +14,4 @@ class Parser:
         self.parser = expressParser(tokens(text))
 
     def schema(self):
-        return self.parser.syntax().children[0]  # just return first schema
+        pass

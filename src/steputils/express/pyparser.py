@@ -443,8 +443,4 @@ class Tokens:
 
     @property
     def string_tokens(self) -> Iterable:
-        for t in self._tokens:
-            if hasattr(t, 'string_tokens'):
-                yield from t.string_tokens
-            else:
-                yield str(t)
+        pass

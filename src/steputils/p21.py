@@ -229,21 +229,12 @@ class HeaderSection:
 
     def get(self, name: str) -> Optional[Entity]:
         """Returns header entry by `name` or ``None`` if not found."""
-        try:
-            return self.entities[name]
-        except KeyError:
-            return None
+        pass
 
     def set_file_description(
         self, description: Optional[Sequence] = None, level: str = "2;1"
     ) -> None:
-        description = ParameterList(description) if description else ParameterList()
-        self.add(
-            Entity(
-                "FILE_DESCRIPTION",
-                ParameterList((ParameterList(description), str(level))),
-            )
-        )
+        pass
 
     def set_file_name(
         self,
@@ -255,30 +246,7 @@ class HeaderSection:
         organization_system: str = "",
         authorization: str = "",
     ) -> None:
-        if not time_stamp:
-            time_stamp = datetime.utcnow().isoformat(timespec="seconds")
-
-        if isinstance(organization, str):
-            organization = (organization,)
-        else:
-            organization = ParameterList(organization)
-
-        self.add(
-            Entity(
-                "FILE_NAME",
-                ParameterList(
-                    (
-                        str(name),
-                        time_stamp,
-                        author,
-                        organization,
-                        preprocessor_version,
-                        organization_system,
-                        authorization,
-                    )
-                ),
-            )
-        )
+        pass
 
     def set_file_schema(self, schemas: Iterable) -> None:
         schema = ParameterList(schemas) if schemas else ParameterList()
@@ -354,7 +322,7 @@ class DataSection:
 
     def references(self) -> Iterable[Reference]:
         """Returns iterable of entity instance names."""
-        return self.instances.keys()
+        pass
 
     def __getitem__(self, ref: str) -> EntityInstance:
         """Returns instance by `ref`, raise :class:`KeyError` if not found."""
@@ -366,10 +334,7 @@ class DataSection:
 
     def get(self, ref: str) -> Optional[EntityInstance]:
         """Returns instance by `ref` of ``None`` if not found."""
-        try:
-            return self.instances[ref]
-        except KeyError:
-            return None
+        pass
 
     def write(self, fp: TextIO):
         fp.write("DATA")
@@ -443,10 +408,7 @@ class StepFile:
             ref: entity instance name as string e.g. ``'#100'``
 
         """
-        try:
-            return self.__getitem__(ref)
-        except KeyError:
-            return None
+        pass
 
     def _rebuild_chain_map(self) -> None:
         """Rebuild chain map for searching across multiple data sections."""
@@ -474,9 +436,7 @@ class StepFile:
             schema: schema of data section, optional
 
         """
-        new_section = DataSection(name=name, schema=schema)
-        self.append(new_section)
-        return new_section
+        pass
 
     def write(self, fp: TextIO) -> None:
         """
@@ -513,8 +473,7 @@ class StepFile:
 
     def save(self, name: str) -> None:
         """Export STEP-file to the file system."""
-        with open(name, mode="wt", encoding=STEP_FILE_ENCODING) as fp:
-            self.write(fp)
+        pass
 
     def __str__(self) -> str:
         """
@@ -532,14 +491,14 @@ class StepFile:
 
     def has_reference(self, ref: str) -> bool:
         """Returns `True` if reference `ref` exist in any data section."""
-        return ref in self._linked_data_sections
+        pass
 
 
 ASCII_ONLY_ENCODED_PARAMETERS = {Enumeration, Keyword, Reference, UnsetParameter}
 
 
 def _to_unicode(s, l, t) -> str:
-    return "".join(chr(int(hexstr, 16)) for hexstr in t[1:-1])
+    pass
 
 
 def quoted_string(s: str) -> str:
@@ -572,162 +531,34 @@ class Lexer:
 
     @property
     def line_number(self):
-        return self.buffer.line_number
+        pass
 
     def parse(self) -> Iterable[str]:
-        def check_valid_terminator():
-            c = self.buffer.look()
-            if (
-                c not in PARAM_TERMINATOR and c > " "
-            ):  # space, \t or \n also terminates parameters
-                raise ParseError(
-                    f'Expected parameter terminator "," or ")" in line {self.buffer.line_number}.'
-                )
-
-        current = self.buffer.look()
-        while current != EOF:
-            if current <= " ":
-                # skip white space, tabs, new line ....
-                self.buffer.get()
-            elif current == "/" and self.buffer.look(1) == "*":
-                self.comment()
-            elif current in SINGLE_CHAR_TOKENS:
-                char = self.buffer.get()
-                if char in "*$":
-                    char = UnsetParameter(char)
-                else:
-                    char = StructureToken(char)
-                yield char
-            elif current in FIRST_KEYWORD_CHAR:
-                yield Keyword(self.keyword())
-            elif current == APOSTROPHE:
-                yield step_decoder(self.string())  # str
-                check_valid_terminator()
-            elif current == "#":
-                yield Reference(self.reference())
-            elif current == "!":
-                yield UserKeyword(self.keyword())
-            elif current in FIRST_NUMBER_CHARS:
-                yield self.number()  # int or float
-                check_valid_terminator()
-            elif current == "." and self.buffer.look(1) in FIRST_ENUM_CHARS:
-                yield Enumeration(self.enum())
-                check_valid_terminator()
-            elif current == '"' and self.buffer.look(1) in "0123":
-                yield self.binary()  # int
-                check_valid_terminator()
-            else:
-                raise ParseError(
-                    f"Unexpected character {current} in line {self.buffer.line_number}."
-                )
-            current = self.buffer.look()
+        pass
 
     def comment(self):
         """Skip comments."""
-        b = self.buffer
-        b.skip(2)
-        current = b.look()
-        while True:
-            if current == "*" and b.look(1) == "/":
-                b.skip(2)
-                return
-            elif current == EOF:
-                raise ParseError("Missing end of comment, got unexpected end of file.")
-            else:
-                b.get()
-                current = b.look()
+        pass
 
     def string(self) -> str:
         """Return string without quotes."""
-        b = self.buffer
-        s = []
-        b.skip()
-        while True:
-            current = b.look()
-            if current == APOSTROPHE:
-                if b.look(1) == APOSTROPHE:
-                    # apostrophe decoding has to be done by the lexer
-                    b.skip(2)
-                    s.append(APOSTROPHE)
-                else:
-                    b.skip()
-                    return "".join(s)
-            elif current in STRING_CHARS:
-                s.append(b.get())
-            elif current in IGNORE_DELIMETERS:
-                b.skip()
-            else:
-                raise ParseError(f'Found invalid character in string "{current}".')
+        pass
 
     def binary(self):
-        b = self.buffer
-        s = []
-        b.skip(2)
-        while True:
-            current = b.look()
-            if current in hexdigits:
-                s.append(b.get())
-            elif current == '"':
-                b.get()
-                return int("".join(s), 16)
-            else:
-                raise ParseError(f"Found invalid binary in line {b.line_number}.")
+        pass
 
     def number(self):
-        b = self.buffer
-        s = []
-        is_real = False
-        while True:
-            current = b.look()
-            if current in NUMBER_CHARS:
-                if current in ".eE":
-                    is_real = True
-                s.append(b.get())
-            else:
-                break
-
-        nstr = "".join(s)
-        try:
-            if is_real:
-                return float(nstr)
-            else:
-                return int(nstr)
-        except ValueError:
-            raise ParseError(f'Found invalid number "{nstr}" in line {b.line_number}.')
+        pass
 
     def enum(self):
-        b = self.buffer
-        s = [b.get(), b.get()]
-        while True:
-            current = b.look()
-            if current in ENUM_CHARS:
-                s.append(b.get())
-                if current == ".":
-                    return "".join(s)
-            else:
-                estr = "".join(s)
-                raise ParseError(
-                    f'Found invalid enum "{estr}" in line {b.line_number}.'
-                )
+        pass
 
     def keyword(self) -> str:
-        b = self.buffer
-        s = [b.get()]
-        while True:
-            if b.look() in KEYWORD_CHARS:
-                s.append(b.get())
-            else:
-                return "".join(s)
+        pass
 
     def reference(self) -> str:
         """References: #1234"""
-        b = self.buffer
-        s = [b.get()]
-        while True:
-            if b.look() in digits:
-                s.append(b.get())
-            else:
-                return "".join(s)
+        pass
 
 
 PARAMETER_TYPES = {
@@ -749,190 +580,40 @@ class Parser:
 
     @property
     def lookahead(self):
-        try:
-            return self.tokens[-1]
-        except IndexError:
-            return None
+        pass
 
     def pop(self):
-        try:
-            return self.tokens.pop()
-        except IndexError:
-            raise ParseError("Unexpected end of file.")
+        pass
 
     def _keyword(self):
         # Lexer accepts invalid keywords if they are a valid reference e.g. "#1=#100(100);"
         # -> parser check is required
-        if KEYWORD.fullmatch(self.lookahead):
-            return self.pop()
-        else:
-            raise ParseError(
-                f'Invalid keyword "{self.lookahead}" in instance: {self.current_instance}.'
-            )
+        pass
 
     def _typed_param(self) -> TypedParameter:
-        name = self._keyword()
-        if self.pop() != "(":
-            raise ParseError(
-                f'Expected "(" after type for typed parameter "{name}" in instance: {self.current_instance}.'
-            )
-        if self.lookahead == "(":
-            param = self._parameter_list()
-        else:
-            if isinstance(self.lookahead, Keyword):
-                param = self._typed_param()
-            else:
-                param = self.pop()
-            if type(param) not in PARAMETER_TYPES:
-                raise ParseError(
-                    f'Expected parameter type for typed parameter "{name}" in instance: {self.current_instance}.'
-                )
-
-        if self.pop() != ")":
-            raise ParseError(
-                f'Expected ")" after typed parameter "{name}" in instance: {self.current_instance}.'
-            )
-        return TypedParameter(name, param)
+        pass
 
     def _parameter_list(self) -> ParameterList:
-        if self.pop() != "(":
-            raise ParseError(
-                f'Expected "(" for parameter list in instance: {self.current_instance}.'
-            )
-        if self.lookahead == ")":  # empty list
-            self.pop()
-            return ParameterList()
-        params = []
-        while True:
-            if self.lookahead == "(":
-                param = self._parameter_list()
-            elif isinstance(self.lookahead, Keyword):
-                param = self._typed_param()
-            elif type(self.lookahead) in PARAMETER_TYPES:
-                param = self.pop()
-            else:
-                raise ParseError(
-                    f'Unexpected parameter "{self.lookahead}" in parameter list in instance: {self.current_instance}.'
-                )
-            params.append(param)
-            if self.lookahead == ")":
-                self.pop()
-                return ParameterList(params)
-            elif self.pop() != ",":
-                raise ParseError(
-                    f'Expected "," between parameters in parameter list in instance: {self.current_instance}.'
-                )
+        pass
 
     def _entity(self) -> Entity:
-        name = self._keyword()
-        if self.lookahead == "(":  # optional parameter list
-            params = self._parameter_list()
-        else:
-            params = None
-        return Entity(name=name, params=params)
+        pass
 
     def _instance(self) -> EntityInstance:
-        instance_id = self.tokens.pop()
-        if not isinstance(instance_id, Reference):
-            raise ParseError(f"Invalid reference: {instance_id}.")
-        self.current_instance = instance_id
-        if self.pop() != "=":
-            raise ParseError(f'Expected "=" after entity instance name: {instance_id}')
-
-        if self.lookahead == "(":  # Complex Instance Entity
-            self.pop()  # (
-            entities = list()
-            while self.lookahead != ")":
-                entity = self._entity()
-                entities.append(entity)
-            self.pop()  # )
-            if self.pop() != ";":
-                raise ParseError(
-                    f'Missing ";" after complex entity instance: {instance_id}'
-                )
-
-            return ComplexEntityInstance(ref=instance_id, entities=entities)
-        else:
-            entity = self._entity()
-            if self.pop() != ";":
-                raise ParseError(
-                    f'Missing ";" after simple entity instance: {instance_id}.'
-                )
-            return SimpleEntityInstance(ref=instance_id, entity=entity)
+        pass
 
     def _header(self) -> HeaderSection:
-        header = HeaderSection()
-        if self.pop() != "HEADER" or self.pop() != ";":
-            raise ParseError("Expected HEADER section.")
-
-        while self.lookahead != "ENDSEC":
-            entity = self._entity()
-            if self.lookahead == ";":
-                self.pop()
-            else:
-                raise ParseError(f'Missing ";" after HEADER entry: {entity.name}.')
-            header.add(entity)
-        self._pop_endsec()
-        return header
+        pass
 
     def _data_section(self) -> DataSection:
-        name = None
-        schema = None
-        if self.pop() != "DATA":
-            raise ParseError("Expected DATA section.")
-        # optional parameter list of data section: DATA('SECTION_NAME',('SCHEMA'))
-        if isinstance(self.lookahead, ParameterList):
-            params = self.pop()
-            if (
-                len(params) == 2
-                and is_string(params[0])
-                and is_parameter_list(params[1])
-            ):
-                name = params[0]
-                schema_list = params[1]
-                if len(schema_list) == 1:
-                    schema = schema_list[0]
-                else:
-                    raise ParseError(
-                        "Expected schema parameter as single string in a list ('SCHEMA')."
-                    )
-            else:
-                raise ParseError(
-                    "Expected data section parameters DATA('SECTION_NAME',('SCHEMA'))."
-                )
-        else:
-            if self.pop() != ";":
-                raise ParseError('Missing ";" after DATA.')
-        data = DataSection(name, schema)
-        while self.lookahead != "ENDSEC":
-            instance = self._instance()
-            data.add(instance)
-        self._pop_endsec()
-        return data
+        pass
 
     def _pop_endsec(self):
-        assert self.pop() == "ENDSEC"
-        if self.pop() != ";":
-            raise ParseError('Missing ";" after ENDSEC.')
+        pass
 
     def parse(self) -> StepFile:
         # TODO: ANCHOR, REFERENCE and SIGNATURE sections (2016) - maybe just to ignore it
-        step = StepFile()
-
-        start_token = self.pop() + self.pop()
-        if start_token != "ISO-10303-21;":
-            raise ParseError("Expected ISO-10303-21; as first record.")
-
-        step.header = self._header()
-        while self.lookahead != "END-ISO-10303-21":
-            # multiple data sections support
-            step.append(self._data_section())
-
-        assert self.pop() == "END-ISO-10303-21"
-        if self.pop() != ";":
-            raise ParseError('Missing ";" after END-ISO-10303-21.')
-
-        return step
+        pass
 
 
 # Public Interface
@@ -940,72 +621,72 @@ class Parser:
 
 def timestamp() -> str:
     """Factory function returns an ISO formatted UTC timestamp."""
-    return datetime.utcnow().isoformat(timespec="seconds")
+    pass
 
 
 def is_string(e) -> bool:
     """Returns ``True`` if `e` is a ``str``."""
-    return type(e) is str
+    pass
 
 
 def is_integer(e) -> bool:
     """Returns ``True`` if `e` is an ``int``."""
-    return type(e) is int
+    pass
 
 
 def is_real(e) -> bool:
     """Returns ``True`` if `e` is a ``float``."""
-    return type(e) is float
+    pass
 
 
 def is_binary(e) -> bool:
     """Returns ``True`` if `e` is a :class:`Binary`."""
-    return type(e) is Binary
+    pass
 
 
 def is_reference(e) -> bool:
     """Returns ``True`` if `e` is an :class:`EntityInstanceName`."""
-    return type(e) is Reference
+    pass
 
 
 def is_keyword(e) -> bool:
     """Returns ``True`` if `e` is a :class:`Keyword`."""
-    return type(e) is Keyword
+    pass
 
 
 def is_enum(e) -> bool:
     """Returns ``True`` if `e` is an :class:`Enumeration`."""
-    return type(e) is Enumeration
+    pass
 
 
 def is_unset_parameter(e) -> bool:
     """Returns ``True`` if `e` is an unset or omitted parameter (:class:`UnsetParameter`)."""
-    return type(e) is UnsetParameter
+    pass
 
 
 def is_typed_parameter(e) -> bool:
     """Returns ``True`` if `e` is a :class:`TypedParameter`."""
-    return type(e) is TypedParameter
+    pass
 
 
 def is_parameter_list(e) -> bool:
     """Returns ``True`` if `e` is a :class:`ParameterList`."""
-    return type(e) is ParameterList
+    pass
 
 
 def is_entity(e) -> bool:
     """Returns ``True`` if `e` is a :class:`Entity`."""
-    return type(e) is Entity
+    pass
 
 
 def is_simple_entity_instance(e) -> bool:
     """Returns ``True`` if `e` is a :class:`SimpleEntityInstance`."""
-    return type(e) is SimpleEntityInstance
+    pass
 
 
 def is_complex_entity_instance(e) -> bool:
     """Returns ``True`` if `e` is a :class:`ComplexEntityInstance`."""
-    return type(e) is ComplexEntityInstance
+    pass
 
 
 def keyword(name: str) -> Keyword:
@@ -1013,20 +694,14 @@ def keyword(name: str) -> Keyword:
     and digits are allowed, standard keyword has to start with an uppercase letter and
     user defined keyword has to start with ``'!'``.
     """
-    if KEYWORD.fullmatch(name):
-        return Keyword(name)
-    else:
-        raise ValueError(f"Invalid formed keyword: {name}")
+    pass
 
 
 def reference(ref: str) -> Reference:
     """Factory function to create a new :class:`Reference` object (Entity Instance Name).
     A reference has to start with ``'#'`` followed by only digits e.g. ``'#100'``
     """
-    if REFERENCE.fullmatch(ref):
-        return Reference(ref)
-    else:
-        raise ValueError(f"Invalid formed reference: {ref}")
+    pass
 
 
 def enum(enum: str) -> Enumeration:
@@ -1034,19 +709,14 @@ def enum(enum: str) -> Enumeration:
     surrounded ``'.'`` and only uppercase letters and digits are allowed
     e.g. ``'.TRUE.'`` or ``'.FALSE.'``.
     """
-    if ENUMERATION.fullmatch(enum):
-        return Enumeration(enum)
-    else:
-        raise ValueError(f"Invalid formed enumeration: {enum}")
+    pass
 
 
 def binary(value: int, unset: int = 0) -> Binary:
     """Factory function to create a new :class:`Binary` object. Only for export used,
     `unset` specifies the uppermost unset bits.
     """
-    if unset not in (0, 1, 2, 3):
-        raise ValueError("Argument `unset` has to be in  range from 0 to 3.")
-    return Binary(int(value), unset)
+    pass
 
 
 def unset_parameter(char: str) -> UnsetParameter:
@@ -1054,14 +724,12 @@ def unset_parameter(char: str) -> UnsetParameter:
     values are given as ``'$'``. Explicit attributes which got re-declared as derived in
     a subtype are encoded as ``'*'`` in the position of the supertype attribute.
     """
-    if char not in "*$":
-        raise ValueError(f'Invalid character for unset parameter: "{char}"')
-    return UnsetParameter(char)
+    pass
 
 
 def parameter_list(*args) -> ParameterList:
     """Factory function to create a new :class:`ParameterList` object."""
-    return ParameterList(args)
+    pass
 
 
 def typed_parameter(type_name: str, param) -> TypedParameter:
@@ -1071,7 +739,7 @@ def typed_parameter(type_name: str, param) -> TypedParameter:
          type_name: type name as ``str`` or :class:`Keyword` object.
          param: typed parameter
     """
-    return TypedParameter(keyword(type_name), param)
+    pass
 
 
 def entity(name: str, params: AnyList) -> Entity:
@@ -1082,7 +750,7 @@ def entity(name: str, params: AnyList) -> Entity:
          params: entity parameters as ``tuple``, ``list`` or :class:`ParameterList`
 
     """
-    return Entity(keyword(name), params)
+    pass
 
 
 def simple_entity_instance(ref: str, entity: Entity) -> SimpleEntityInstance:
@@ -1092,7 +760,7 @@ def simple_entity_instance(ref: str, entity: Entity) -> SimpleEntityInstance:
         ref: instance reference as ``str`` or :class:`Reference` object.
         entity: entity as :class:`Entity` object
     """
-    return SimpleEntityInstance(reference(ref), entity)
+    pass
 
 
 def simple_instance(ref: str, name: str, params: AnyList) -> SimpleEntityInstance:
@@ -1105,7 +773,7 @@ def simple_instance(ref: str, name: str, params: AnyList) -> SimpleEntityInstanc
         params: entity parameters as ``tuple``, ``list`` or :class:`ParameterList`
 
     """
-    return SimpleEntityInstance(reference(ref), entity(name, params))
+    pass
 
 
 def complex_entity_instance(ref: str, entities: list[Entity]) -> ComplexEntityInstance:
@@ -1116,15 +784,12 @@ def complex_entity_instance(ref: str, entities: list[Entity]) -> ComplexEntityIn
         entities: list of :class:`Entity` objects.
 
     """
-    for entity in entities:
-        if not is_entity(entity):
-            raise ValueError("Only Entity() types allowed.")
-    return ComplexEntityInstance(reference(ref), entities)
+    pass
 
 
 def new_step_file() -> StepFile:
     """Factory function to create a new :class:`StepFile` object."""
-    return StepFile()
+    pass
 
 
 def loads(s: str) -> StepFile:
@@ -1137,8 +802,7 @@ def loads(s: str) -> StepFile:
         s: STEP-file content as unicode string
 
     """
-    lexer = Lexer(s)
-    return Parser(lexer).parse()
+    pass
 
 
 def load(fp: TextIO) -> StepFile:
@@ -1155,11 +819,9 @@ def load(fp: TextIO) -> StepFile:
         fp: STEP-file content as text stream yielding unicode strings
 
     """
-    content = fp.read()
-    return loads(content)
+    pass
 
 
 def readfile(filename: str) -> StepFile:
     """Read STEP-file (ISO 10303-21:2002) `filename` from file system."""
-    with open(filename, "rt", encoding=STEP_FILE_ENCODING) as fp:
-        return load(fp)
+    pass
